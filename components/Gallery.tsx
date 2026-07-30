@@ -22,7 +22,7 @@ const images = [
   { src: "/images/animal-of-cnp/IMG_5485.JPG", alt: "Rhinos by the river" },
   { src: "/images/animal-of-cnp/IMG_5486.JPG", alt: "Gharial Crocodile" },
   { src: "/images/animal-of-cnp/IMG_5487.JPG", alt: "A pair of Ruddy Shelduck" },
-  { src: "/images/animal-of-cnp/IMG_5488.JPG", alt: "A kite" },
+  { src: "/images/animal-of-cnp/IMG_5488.JPG", alt: "Crested Serpent Eagle" },
   { src: "/images/animal-of-cnp/IMG_5489.JPG", alt: "Spotted Langur in the wild" },
   { src: "/images/animal-of-cnp/IMG_5490.JPG", alt: "Red Junglefowl" },
   { src: "/images/animal-of-cnp/IMG_5491.JPG", alt: "Monitor lizard" },

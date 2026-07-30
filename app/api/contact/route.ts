@@ -11,16 +11,28 @@ const schema = z.object({
   message: z.string().min(1).max(5000),
 });
 
-export async function OPTIONS() {
-  return corsResponse();
+export async function OPTIONS(request: NextRequest) {
+  return corsResponse(request.headers.get("origin"));
 }
 
 export async function POST(request: NextRequest) {
   try {
+    const origin = request.headers.get("origin");
     const body = await request.json();
+
+    if (body.website !== undefined && body.website !== "") {
+      return withCors(errorResponse("Spam detected", 400), origin);
+    }
+
     const parsed = schema.safeParse(body);
     if (!parsed.success) {
-      return withCors(errorResponse("Validation failed: " + parsed.error.issues.map((e) => e.message).join(", "), 400));
+      return withCors(
+        errorResponse(
+          "Validation failed: " + parsed.error.issues.map((e) => e.message).join(", "),
+          400
+        ),
+        origin
+      );
     }
 
     await withDb((prisma) => prisma.message.create({ data: parsed.data }));
@@ -31,9 +43,9 @@ export async function POST(request: NextRequest) {
       console.error("Failed to send contact email:", err);
     }
 
-    return withCors(NextResponse.json({ success: true }));
+    return withCors(NextResponse.json({ success: true }), origin);
   } catch (err) {
     console.error("Contact API error:", err);
-    return withCors(errorResponse("Internal server error", 500));
+    return withCors(errorResponse("Internal server error", 500), request.headers.get("origin"));
   }
 }

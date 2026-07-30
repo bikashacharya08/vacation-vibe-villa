@@ -15,6 +15,7 @@ interface FormState {
   checkOut: string;
   guests: number;
   message: string;
+  website: string;
 }
 
 interface FormErrors {
@@ -36,6 +37,7 @@ const initialForm: FormState = {
   checkOut: "",
   guests: 2,
   message: "",
+  website: "",
 };
 
 export default function Booking() {
@@ -43,6 +45,7 @@ export default function Booking() {
   const [errors, setErrors] = useState<FormErrors>({});
   const [sending, setSending] = useState(false);
   const [done, setDone] = useState(false);
+  const [submittedName, setSubmittedName] = useState("");
 
   const today = useMemo(() => new Date().toISOString().split("T")[0], []);
 
@@ -109,6 +112,7 @@ export default function Booking() {
       const data = await res.json().catch(() => ({}));
 
       if (res.ok) {
+        setSubmittedName(form.name.trim());
         setDone(true);
         setForm(initialForm);
         setErrors({});
@@ -160,7 +164,7 @@ export default function Booking() {
 
           {done ? (
             <div className="max-w-2xl mx-auto text-white text-sm bg-black/40 backdrop-blur-sm p-6 border border-white/20 text-center rounded-lg">
-              <p className="font-display text-2xl text-gold mb-2">Thank you, {form.name}!</p>
+              <p className="font-display text-2xl text-gold mb-2">Thank you, {submittedName}!</p>
               <p className="leading-relaxed font-light">
                 Your booking request has been received. A confirmation email has been sent to your inbox.
                 <br className="hidden sm:block" />
@@ -176,7 +180,7 @@ export default function Booking() {
                 </a>
               </p>
               <button
-                onClick={() => { setDone(false); setForm(initialForm); }}
+                onClick={() => { setDone(false); setSubmittedName(""); setForm(initialForm); }}
                 className="mt-6 px-6 py-2 border border-white/30 rounded-lg text-white hover:bg-white/10 transition-colors"
               >
                 Submit another request
@@ -314,15 +318,16 @@ export default function Booking() {
                 )}
               </div>
 
-              {/* honeypot field — hidden from real users */}
-              <div className="hidden" aria-hidden="true">
+              <div className="absolute -left-[9999px] h-0 w-0 overflow-hidden" aria-hidden="true">
+                <label htmlFor="booking-website">Website</label>
                 <input
+                  id="booking-website"
                   type="text"
                   name="website"
                   tabIndex={-1}
                   autoComplete="off"
-                  value=""
-                  readOnly
+                  value={form.website}
+                  onChange={(e) => handleChange("website", e.target.value)}
                 />
               </div>
 

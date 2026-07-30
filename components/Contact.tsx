@@ -33,7 +33,13 @@ const whatsappLink =
 import Reveal from "./Reveal";
 
 export default function Contact() {
-  const [form, setForm] = useState({ firstName: "", lastName: "", email: "", message: "" });
+  const [form, setForm] = useState({
+    firstName: "",
+    lastName: "",
+    email: "",
+    message: "",
+    website: "",
+  });
   const [sending, setSending] = useState(false);
   const [done, setDone] = useState(false);
   const [error, setError] = useState("");
@@ -50,7 +56,7 @@ export default function Contact() {
       });
       if (res.ok) {
         setDone(true);
-        setForm({ firstName: "", lastName: "", email: "", message: "" });
+        setForm({ firstName: "", lastName: "", email: "", message: "", website: "" });
       } else {
         const data = await res.json();
         setError(data.error || "Failed to send message.");
@@ -130,6 +136,19 @@ export default function Contact() {
                   onChange={(e) => setForm({ ...form, message: e.target.value })}
                   className="min-h-[120px] w-full pb-3 bg-transparent text-charcoal placeholder:text-stone/70 border-b border-charcoal/20 focus:border-gold focus:outline-none transition-colors rounded-none resize-none text-base font-light"
                   placeholder="How can we assist you? *"
+                />
+              </div>
+
+              <div className="absolute -left-[9999px] h-0 w-0 overflow-hidden" aria-hidden="true">
+                <label htmlFor="contact-website">Website</label>
+                <input
+                  id="contact-website"
+                  type="text"
+                  name="website"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  value={form.website}
+                  onChange={(e) => setForm({ ...form, website: e.target.value })}
                 />
               </div>
 

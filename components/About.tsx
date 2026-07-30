@@ -47,11 +47,11 @@ export default function About() {
 
             <Reveal delay={200} className="flex flex-col gap-5">
               <p className="text-stone text-base md:text-lg font-light leading-relaxed">
-                Vacation Vibe Villa is a cozy 2-bedroom home on Bacchauli Road, Ratnanagar, Sauraha, Chitwan
-                — your gateway to authentic Nepali village life. With a fully
-                equipped kitchen, comfortable living room, and a balcony
-                overlooking greenery, it&apos;s the perfect base for exploring
-                Chitwan National Park and the surrounding wonders of Nepal.
+                Vacation Vibe Villa is a cozy 2-bedroom private villa and homestay
+                on Bacchauli Road, Ratnanagar, Sauraha, Chitwan — one of the best
+                places to stay near Chitwan National Park. With a fully equipped
+                kitchen, comfortable living room, and a balcony overlooking
+                greenery, it is a peaceful alternative to busy Sauraha hotels.
               </p>
               <p className="text-stone text-base md:text-lg font-light leading-relaxed">
                 Step outside and you&apos;ll find our little farm, a fish pond,

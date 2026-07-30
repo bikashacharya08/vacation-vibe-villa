@@ -6,6 +6,8 @@ export function errorResponse(message: string, status: number) {
 
 export function corsHeaders(origin?: string | null) {
   const allowedOrigins = [
+    "https://vacationvibevilla.com.np",
+    "https://www.vacationvibevilla.com.np",
     "https://vacation-vibe-villa.vercel.app",
     process.env.VERCEL_URL && `https://${process.env.VERCEL_URL}`,
   ].filter(Boolean) as string[];

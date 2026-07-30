@@ -7,11 +7,15 @@ async function main() {
   const password = process.env.ADMIN_PASSWORD || "admin123";
 
   await withDb(async (prisma) => {
+    const hashed = bcrypt.hashSync(password, 12);
     const existing = await prisma.admin.findUnique({ where: { username } });
     if (existing) {
-      console.log("Admin user already exists");
+      await prisma.admin.update({
+        where: { username },
+        data: { password: hashed },
+      });
+      console.log("Admin user password updated:", username);
     } else {
-      const hashed = bcrypt.hashSync(password, 12);
       await prisma.admin.create({
         data: {
           username,

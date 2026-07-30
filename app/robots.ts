@@ -6,9 +6,15 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: "/admin/",
+        disallow: ["/admin/", "/api/"],
+      },
+      {
+        userAgent: "Googlebot",
+        allow: "/",
+        disallow: ["/admin/", "/api/"],
       },
     ],
     sitemap: "https://vacationvibevilla.com.np/sitemap.xml",
+    host: "https://vacationvibevilla.com.np",
   };
 }

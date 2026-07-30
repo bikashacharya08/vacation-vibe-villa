@@ -1,4 +1,5 @@
-const whatsappApiKey = process.env.WHATSAPP_API_KEY;
+const ultraMsgInstanceId = process.env.ULTRAMSG_INSTANCE_ID;
+const ultraMsgToken = process.env.ULTRAMSG_TOKEN;
 const adminWhatsAppNumber = process.env.WHATSAPP_ADMIN_NUMBER;
 
 export async function sendWhatsAppBookingNotification(data: {
@@ -11,8 +12,8 @@ export async function sendWhatsAppBookingNotification(data: {
   message: string;
   id: number;
 }) {
-  if (!whatsappApiKey || !adminWhatsAppNumber) {
-    console.log("WhatsApp notification skipped: WHATSAPP_API_KEY or WHATSAPP_ADMIN_NUMBER not configured");
+  if (!ultraMsgInstanceId || !ultraMsgToken || !adminWhatsAppNumber) {
+    console.log("WhatsApp notification skipped: ULTRAMSG_INSTANCE_ID, ULTRAMSG_TOKEN or WHATSAPP_ADMIN_NUMBER not configured");
     return;
   }
 
@@ -30,16 +31,22 @@ export async function sendWhatsAppBookingNotification(data: {
     `View booking in admin: https://vacationvibevilla.com.np/admin`,
   ].join("\n");
 
-  const url = new URL("https://api.callmebot.com/whatsapp.php");
-  url.searchParams.set("phone", adminWhatsAppNumber.replace(/\+/g, "").replace(/-/g, ""));
-  url.searchParams.set("apikey", whatsappApiKey);
-  url.searchParams.set("text", text);
+  const url = `https://api.ultramsg.com/${ultraMsgInstanceId}/messages/chat`;
 
   try {
-    const res = await fetch(url.toString(), { method: "GET" });
+    const res = await fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: new URLSearchParams({
+        token: ultraMsgToken,
+        to: adminWhatsAppNumber.replace(/\+/g, "").replace(/-/g, ""),
+        body: text,
+      }),
+    });
+
     if (!res.ok) {
       const body = await res.text().catch(() => "unknown");
-      throw new Error(`CallMeBot failed: ${res.status} ${body}`);
+      throw new Error(`UltraMsg failed: ${res.status} ${body}`);
     }
   } catch (err) {
     console.error("Failed to send WhatsApp notification:", err);

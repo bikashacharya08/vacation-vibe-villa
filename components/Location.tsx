@@ -41,19 +41,20 @@ export default function Location() {
           <div>
             <Reveal>
               <p className="text-gold font-medium text-sm tracking-[0.25em] uppercase mb-4">
-                Explore Sauraha & Chitwan
+                Hotels in Sauraha &amp; Chitwan
               </p>
               <h2 className="font-display text-3xl md:text-5xl text-charcoal leading-tight mb-6">
-                Adventure, culture & nature
+                Stay near Chitwan National Park
                 <br />
-                <span className="text-gold">right on your doorstep</span>
+                <span className="text-gold">in the heart of Sauraha</span>
               </h2>
               <p className="text-stone text-base md:text-lg leading-relaxed mb-8">
-                Vacation Vibe Villa is located in Sauraha — the main gateway to
-                Chitwan National Park. From jungle safaris to cultural village
-                tours, bird watching to trekking, everything is within easy reach.
-                Tourist coaches stop right at our gate, and we can also arrange
-                airport transfers from Bharatpur or Kathmandu.
+                Looking for hotels in Sauraha? Vacation Vibe Villa sits in the
+                heart of Sauraha — the main gateway to Chitwan National Park.
+                From jungle safaris to cultural village tours, bird watching to
+                trekking, everything is within easy reach. Tourist coaches stop
+                right at our gate, and we can arrange airport transfers from
+                Bharatpur or Kathmandu.
               </p>
             </Reveal>
 

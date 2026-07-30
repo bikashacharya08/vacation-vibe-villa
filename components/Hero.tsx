@@ -9,7 +9,7 @@ export default function Hero() {
     >
       <Image
         src="/images/luna.jpeg"
-        alt="Vacation Vibe Villa — Luna"
+        alt="Vacation Vibe Villa — private villa and hotel in Sauraha, Chitwan Nepal"
         fill
         sizes="100vw"
         priority
@@ -33,10 +33,17 @@ export default function Hero() {
           </h1>
         </Reveal>
 
+        <Reveal delay={400}>
+          <p className="text-white/90 text-sm md:text-base font-medium tracking-wide mb-4 drop-shadow-md">
+            Private Villa &amp; Homestay in Sauraha, Chitwan
+          </p>
+        </Reveal>
+
         <Reveal delay={500}>
           <p className="text-white/95 text-base sm:text-lg md:text-xl font-light max-w-2xl mx-auto mb-8 md:mb-12 px-2 sm:px-0 drop-shadow-lg">
-            Your gateway to authentic Nepali village life, just minutes from
-            Chitwan National Park. A sanctuary of peace, nature, and golden sunsets.
+            One of the best places to stay in Sauraha — minutes from Chitwan
+            National Park. Authentic Nepali village life, jungle safari, nature,
+            and golden sunsets.
           </p>
         </Reveal>
 
