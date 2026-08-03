@@ -24,6 +24,25 @@ async function main() {
       });
       console.log("Admin user created:", username);
     }
+
+    const property = await prisma.property.findFirst({ orderBy: { id: "asc" } });
+    if (!property) {
+      await prisma.property.create({
+        data: {
+          name: "Vacation Vibe Villa",
+          nightlyRate: 12000,
+          cleaningFee: 0,
+          currency: "NPR",
+          maxGuests: 4,
+          minStay: 1,
+          paymentInstructions:
+            "Please transfer the total amount within 24 hours and reply with the payment screenshot. Your dates are held once booked.",
+        },
+      });
+      console.log("Default property settings created (NPR 12,000/night)");
+    } else {
+      console.log("Property settings already exist (id:", property.id + ")");
+    }
   });
 }
 

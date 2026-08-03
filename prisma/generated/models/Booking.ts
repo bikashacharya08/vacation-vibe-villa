@@ -29,11 +29,19 @@ export type AggregateBooking = {
 export type BookingAvgAggregateOutputType = {
   id: number | null
   guests: number | null
+  nights: number | null
+  nightlyRate: number | null
+  cleaningFee: number | null
+  totalPrice: number | null
 }
 
 export type BookingSumAggregateOutputType = {
   id: number | null
   guests: number | null
+  nights: number | null
+  nightlyRate: number | null
+  cleaningFee: number | null
+  totalPrice: number | null
 }
 
 export type BookingMinAggregateOutputType = {
@@ -45,7 +53,15 @@ export type BookingMinAggregateOutputType = {
   checkOut: string | null
   guests: number | null
   message: string | null
+  nights: number | null
+  nightlyRate: number | null
+  cleaningFee: number | null
+  totalPrice: number | null
+  currency: string | null
   status: string | null
+  paymentStatus: string | null
+  paymentMethod: string | null
+  source: string | null
   createdAt: Date | null
   updatedAt: Date | null
 }
@@ -59,7 +75,15 @@ export type BookingMaxAggregateOutputType = {
   checkOut: string | null
   guests: number | null
   message: string | null
+  nights: number | null
+  nightlyRate: number | null
+  cleaningFee: number | null
+  totalPrice: number | null
+  currency: string | null
   status: string | null
+  paymentStatus: string | null
+  paymentMethod: string | null
+  source: string | null
   createdAt: Date | null
   updatedAt: Date | null
 }
@@ -73,7 +97,15 @@ export type BookingCountAggregateOutputType = {
   checkOut: number
   guests: number
   message: number
+  nights: number
+  nightlyRate: number
+  cleaningFee: number
+  totalPrice: number
+  currency: number
   status: number
+  paymentStatus: number
+  paymentMethod: number
+  source: number
   createdAt: number
   updatedAt: number
   _all: number
@@ -83,11 +115,19 @@ export type BookingCountAggregateOutputType = {
 export type BookingAvgAggregateInputType = {
   id?: true
   guests?: true
+  nights?: true
+  nightlyRate?: true
+  cleaningFee?: true
+  totalPrice?: true
 }
 
 export type BookingSumAggregateInputType = {
   id?: true
   guests?: true
+  nights?: true
+  nightlyRate?: true
+  cleaningFee?: true
+  totalPrice?: true
 }
 
 export type BookingMinAggregateInputType = {
@@ -99,7 +139,15 @@ export type BookingMinAggregateInputType = {
   checkOut?: true
   guests?: true
   message?: true
+  nights?: true
+  nightlyRate?: true
+  cleaningFee?: true
+  totalPrice?: true
+  currency?: true
   status?: true
+  paymentStatus?: true
+  paymentMethod?: true
+  source?: true
   createdAt?: true
   updatedAt?: true
 }
@@ -113,7 +161,15 @@ export type BookingMaxAggregateInputType = {
   checkOut?: true
   guests?: true
   message?: true
+  nights?: true
+  nightlyRate?: true
+  cleaningFee?: true
+  totalPrice?: true
+  currency?: true
   status?: true
+  paymentStatus?: true
+  paymentMethod?: true
+  source?: true
   createdAt?: true
   updatedAt?: true
 }
@@ -127,7 +183,15 @@ export type BookingCountAggregateInputType = {
   checkOut?: true
   guests?: true
   message?: true
+  nights?: true
+  nightlyRate?: true
+  cleaningFee?: true
+  totalPrice?: true
+  currency?: true
   status?: true
+  paymentStatus?: true
+  paymentMethod?: true
+  source?: true
   createdAt?: true
   updatedAt?: true
   _all?: true
@@ -228,7 +292,15 @@ export type BookingGroupByOutputType = {
   checkOut: string
   guests: number
   message: string
+  nights: number
+  nightlyRate: number
+  cleaningFee: number
+  totalPrice: number
+  currency: string
   status: string
+  paymentStatus: string
+  paymentMethod: string
+  source: string
   createdAt: Date
   updatedAt: Date
   _count: BookingCountAggregateOutputType | null
@@ -265,7 +337,15 @@ export type BookingWhereInput = {
   checkOut?: Prisma.StringFilter<"Booking"> | string
   guests?: Prisma.IntFilter<"Booking"> | number
   message?: Prisma.StringFilter<"Booking"> | string
+  nights?: Prisma.IntFilter<"Booking"> | number
+  nightlyRate?: Prisma.FloatFilter<"Booking"> | number
+  cleaningFee?: Prisma.FloatFilter<"Booking"> | number
+  totalPrice?: Prisma.FloatFilter<"Booking"> | number
+  currency?: Prisma.StringFilter<"Booking"> | string
   status?: Prisma.StringFilter<"Booking"> | string
+  paymentStatus?: Prisma.StringFilter<"Booking"> | string
+  paymentMethod?: Prisma.StringFilter<"Booking"> | string
+  source?: Prisma.StringFilter<"Booking"> | string
   createdAt?: Prisma.DateTimeFilter<"Booking"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"Booking"> | Date | string
 }
@@ -279,7 +359,15 @@ export type BookingOrderByWithRelationInput = {
   checkOut?: Prisma.SortOrder
   guests?: Prisma.SortOrder
   message?: Prisma.SortOrder
+  nights?: Prisma.SortOrder
+  nightlyRate?: Prisma.SortOrder
+  cleaningFee?: Prisma.SortOrder
+  totalPrice?: Prisma.SortOrder
+  currency?: Prisma.SortOrder
   status?: Prisma.SortOrder
+  paymentStatus?: Prisma.SortOrder
+  paymentMethod?: Prisma.SortOrder
+  source?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
 }
@@ -296,7 +384,15 @@ export type BookingWhereUniqueInput = Prisma.AtLeast<{
   checkOut?: Prisma.StringFilter<"Booking"> | string
   guests?: Prisma.IntFilter<"Booking"> | number
   message?: Prisma.StringFilter<"Booking"> | string
+  nights?: Prisma.IntFilter<"Booking"> | number
+  nightlyRate?: Prisma.FloatFilter<"Booking"> | number
+  cleaningFee?: Prisma.FloatFilter<"Booking"> | number
+  totalPrice?: Prisma.FloatFilter<"Booking"> | number
+  currency?: Prisma.StringFilter<"Booking"> | string
   status?: Prisma.StringFilter<"Booking"> | string
+  paymentStatus?: Prisma.StringFilter<"Booking"> | string
+  paymentMethod?: Prisma.StringFilter<"Booking"> | string
+  source?: Prisma.StringFilter<"Booking"> | string
   createdAt?: Prisma.DateTimeFilter<"Booking"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"Booking"> | Date | string
 }, "id">
@@ -310,7 +406,15 @@ export type BookingOrderByWithAggregationInput = {
   checkOut?: Prisma.SortOrder
   guests?: Prisma.SortOrder
   message?: Prisma.SortOrder
+  nights?: Prisma.SortOrder
+  nightlyRate?: Prisma.SortOrder
+  cleaningFee?: Prisma.SortOrder
+  totalPrice?: Prisma.SortOrder
+  currency?: Prisma.SortOrder
   status?: Prisma.SortOrder
+  paymentStatus?: Prisma.SortOrder
+  paymentMethod?: Prisma.SortOrder
+  source?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
   _count?: Prisma.BookingCountOrderByAggregateInput
@@ -332,7 +436,15 @@ export type BookingScalarWhereWithAggregatesInput = {
   checkOut?: Prisma.StringWithAggregatesFilter<"Booking"> | string
   guests?: Prisma.IntWithAggregatesFilter<"Booking"> | number
   message?: Prisma.StringWithAggregatesFilter<"Booking"> | string
+  nights?: Prisma.IntWithAggregatesFilter<"Booking"> | number
+  nightlyRate?: Prisma.FloatWithAggregatesFilter<"Booking"> | number
+  cleaningFee?: Prisma.FloatWithAggregatesFilter<"Booking"> | number
+  totalPrice?: Prisma.FloatWithAggregatesFilter<"Booking"> | number
+  currency?: Prisma.StringWithAggregatesFilter<"Booking"> | string
   status?: Prisma.StringWithAggregatesFilter<"Booking"> | string
+  paymentStatus?: Prisma.StringWithAggregatesFilter<"Booking"> | string
+  paymentMethod?: Prisma.StringWithAggregatesFilter<"Booking"> | string
+  source?: Prisma.StringWithAggregatesFilter<"Booking"> | string
   createdAt?: Prisma.DateTimeWithAggregatesFilter<"Booking"> | Date | string
   updatedAt?: Prisma.DateTimeWithAggregatesFilter<"Booking"> | Date | string
 }
@@ -345,7 +457,15 @@ export type BookingCreateInput = {
   checkOut: string
   guests: number
   message?: string
+  nights?: number
+  nightlyRate?: number
+  cleaningFee?: number
+  totalPrice?: number
+  currency?: string
   status?: string
+  paymentStatus?: string
+  paymentMethod?: string
+  source?: string
   createdAt?: Date | string
   updatedAt?: Date | string
 }
@@ -359,7 +479,15 @@ export type BookingUncheckedCreateInput = {
   checkOut: string
   guests: number
   message?: string
+  nights?: number
+  nightlyRate?: number
+  cleaningFee?: number
+  totalPrice?: number
+  currency?: string
   status?: string
+  paymentStatus?: string
+  paymentMethod?: string
+  source?: string
   createdAt?: Date | string
   updatedAt?: Date | string
 }
@@ -372,7 +500,15 @@ export type BookingUpdateInput = {
   checkOut?: Prisma.StringFieldUpdateOperationsInput | string
   guests?: Prisma.IntFieldUpdateOperationsInput | number
   message?: Prisma.StringFieldUpdateOperationsInput | string
+  nights?: Prisma.IntFieldUpdateOperationsInput | number
+  nightlyRate?: Prisma.FloatFieldUpdateOperationsInput | number
+  cleaningFee?: Prisma.FloatFieldUpdateOperationsInput | number
+  totalPrice?: Prisma.FloatFieldUpdateOperationsInput | number
+  currency?: Prisma.StringFieldUpdateOperationsInput | string
   status?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentStatus?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentMethod?: Prisma.StringFieldUpdateOperationsInput | string
+  source?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
@@ -386,7 +522,15 @@ export type BookingUncheckedUpdateInput = {
   checkOut?: Prisma.StringFieldUpdateOperationsInput | string
   guests?: Prisma.IntFieldUpdateOperationsInput | number
   message?: Prisma.StringFieldUpdateOperationsInput | string
+  nights?: Prisma.IntFieldUpdateOperationsInput | number
+  nightlyRate?: Prisma.FloatFieldUpdateOperationsInput | number
+  cleaningFee?: Prisma.FloatFieldUpdateOperationsInput | number
+  totalPrice?: Prisma.FloatFieldUpdateOperationsInput | number
+  currency?: Prisma.StringFieldUpdateOperationsInput | string
   status?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentStatus?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentMethod?: Prisma.StringFieldUpdateOperationsInput | string
+  source?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
@@ -400,7 +544,15 @@ export type BookingCreateManyInput = {
   checkOut: string
   guests: number
   message?: string
+  nights?: number
+  nightlyRate?: number
+  cleaningFee?: number
+  totalPrice?: number
+  currency?: string
   status?: string
+  paymentStatus?: string
+  paymentMethod?: string
+  source?: string
   createdAt?: Date | string
   updatedAt?: Date | string
 }
@@ -413,7 +565,15 @@ export type BookingUpdateManyMutationInput = {
   checkOut?: Prisma.StringFieldUpdateOperationsInput | string
   guests?: Prisma.IntFieldUpdateOperationsInput | number
   message?: Prisma.StringFieldUpdateOperationsInput | string
+  nights?: Prisma.IntFieldUpdateOperationsInput | number
+  nightlyRate?: Prisma.FloatFieldUpdateOperationsInput | number
+  cleaningFee?: Prisma.FloatFieldUpdateOperationsInput | number
+  totalPrice?: Prisma.FloatFieldUpdateOperationsInput | number
+  currency?: Prisma.StringFieldUpdateOperationsInput | string
   status?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentStatus?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentMethod?: Prisma.StringFieldUpdateOperationsInput | string
+  source?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
@@ -427,7 +587,15 @@ export type BookingUncheckedUpdateManyInput = {
   checkOut?: Prisma.StringFieldUpdateOperationsInput | string
   guests?: Prisma.IntFieldUpdateOperationsInput | number
   message?: Prisma.StringFieldUpdateOperationsInput | string
+  nights?: Prisma.IntFieldUpdateOperationsInput | number
+  nightlyRate?: Prisma.FloatFieldUpdateOperationsInput | number
+  cleaningFee?: Prisma.FloatFieldUpdateOperationsInput | number
+  totalPrice?: Prisma.FloatFieldUpdateOperationsInput | number
+  currency?: Prisma.StringFieldUpdateOperationsInput | string
   status?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentStatus?: Prisma.StringFieldUpdateOperationsInput | string
+  paymentMethod?: Prisma.StringFieldUpdateOperationsInput | string
+  source?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
@@ -441,7 +609,15 @@ export type BookingCountOrderByAggregateInput = {
   checkOut?: Prisma.SortOrder
   guests?: Prisma.SortOrder
   message?: Prisma.SortOrder
+  nights?: Prisma.SortOrder
+  nightlyRate?: Prisma.SortOrder
+  cleaningFee?: Prisma.SortOrder
+  totalPrice?: Prisma.SortOrder
+  currency?: Prisma.SortOrder
   status?: Prisma.SortOrder
+  paymentStatus?: Prisma.SortOrder
+  paymentMethod?: Prisma.SortOrder
+  source?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
 }
@@ -449,6 +625,10 @@ export type BookingCountOrderByAggregateInput = {
 export type BookingAvgOrderByAggregateInput = {
   id?: Prisma.SortOrder
   guests?: Prisma.SortOrder
+  nights?: Prisma.SortOrder
+  nightlyRate?: Prisma.SortOrder
+  cleaningFee?: Prisma.SortOrder
+  totalPrice?: Prisma.SortOrder
 }
 
 export type BookingMaxOrderByAggregateInput = {
@@ -460,7 +640,15 @@ export type BookingMaxOrderByAggregateInput = {
   checkOut?: Prisma.SortOrder
   guests?: Prisma.SortOrder
   message?: Prisma.SortOrder
+  nights?: Prisma.SortOrder
+  nightlyRate?: Prisma.SortOrder
+  cleaningFee?: Prisma.SortOrder
+  totalPrice?: Prisma.SortOrder
+  currency?: Prisma.SortOrder
   status?: Prisma.SortOrder
+  paymentStatus?: Prisma.SortOrder
+  paymentMethod?: Prisma.SortOrder
+  source?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
 }
@@ -474,7 +662,15 @@ export type BookingMinOrderByAggregateInput = {
   checkOut?: Prisma.SortOrder
   guests?: Prisma.SortOrder
   message?: Prisma.SortOrder
+  nights?: Prisma.SortOrder
+  nightlyRate?: Prisma.SortOrder
+  cleaningFee?: Prisma.SortOrder
+  totalPrice?: Prisma.SortOrder
+  currency?: Prisma.SortOrder
   status?: Prisma.SortOrder
+  paymentStatus?: Prisma.SortOrder
+  paymentMethod?: Prisma.SortOrder
+  source?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
 }
@@ -482,6 +678,10 @@ export type BookingMinOrderByAggregateInput = {
 export type BookingSumOrderByAggregateInput = {
   id?: Prisma.SortOrder
   guests?: Prisma.SortOrder
+  nights?: Prisma.SortOrder
+  nightlyRate?: Prisma.SortOrder
+  cleaningFee?: Prisma.SortOrder
+  totalPrice?: Prisma.SortOrder
 }
 
 
@@ -495,7 +695,15 @@ export type BookingSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs 
   checkOut?: boolean
   guests?: boolean
   message?: boolean
+  nights?: boolean
+  nightlyRate?: boolean
+  cleaningFee?: boolean
+  totalPrice?: boolean
+  currency?: boolean
   status?: boolean
+  paymentStatus?: boolean
+  paymentMethod?: boolean
+  source?: boolean
   createdAt?: boolean
   updatedAt?: boolean
 }, ExtArgs["result"]["booking"]>
@@ -509,7 +717,15 @@ export type BookingSelectCreateManyAndReturn<ExtArgs extends runtime.Types.Exten
   checkOut?: boolean
   guests?: boolean
   message?: boolean
+  nights?: boolean
+  nightlyRate?: boolean
+  cleaningFee?: boolean
+  totalPrice?: boolean
+  currency?: boolean
   status?: boolean
+  paymentStatus?: boolean
+  paymentMethod?: boolean
+  source?: boolean
   createdAt?: boolean
   updatedAt?: boolean
 }, ExtArgs["result"]["booking"]>
@@ -523,7 +739,15 @@ export type BookingSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Exten
   checkOut?: boolean
   guests?: boolean
   message?: boolean
+  nights?: boolean
+  nightlyRate?: boolean
+  cleaningFee?: boolean
+  totalPrice?: boolean
+  currency?: boolean
   status?: boolean
+  paymentStatus?: boolean
+  paymentMethod?: boolean
+  source?: boolean
   createdAt?: boolean
   updatedAt?: boolean
 }, ExtArgs["result"]["booking"]>
@@ -537,12 +761,20 @@ export type BookingSelectScalar = {
   checkOut?: boolean
   guests?: boolean
   message?: boolean
+  nights?: boolean
+  nightlyRate?: boolean
+  cleaningFee?: boolean
+  totalPrice?: boolean
+  currency?: boolean
   status?: boolean
+  paymentStatus?: boolean
+  paymentMethod?: boolean
+  source?: boolean
   createdAt?: boolean
   updatedAt?: boolean
 }
 
-export type BookingOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "name" | "email" | "phone" | "checkIn" | "checkOut" | "guests" | "message" | "status" | "createdAt" | "updatedAt", ExtArgs["result"]["booking"]>
+export type BookingOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "name" | "email" | "phone" | "checkIn" | "checkOut" | "guests" | "message" | "nights" | "nightlyRate" | "cleaningFee" | "totalPrice" | "currency" | "status" | "paymentStatus" | "paymentMethod" | "source" | "createdAt" | "updatedAt", ExtArgs["result"]["booking"]>
 
 export type $BookingPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   name: "Booking"
@@ -556,7 +788,15 @@ export type $BookingPayload<ExtArgs extends runtime.Types.Extensions.InternalArg
     checkOut: string
     guests: number
     message: string
+    nights: number
+    nightlyRate: number
+    cleaningFee: number
+    totalPrice: number
+    currency: string
     status: string
+    paymentStatus: string
+    paymentMethod: string
+    source: string
     createdAt: Date
     updatedAt: Date
   }, ExtArgs["result"]["booking"]>
@@ -990,7 +1230,15 @@ export interface BookingFieldRefs {
   readonly checkOut: Prisma.FieldRef<"Booking", 'String'>
   readonly guests: Prisma.FieldRef<"Booking", 'Int'>
   readonly message: Prisma.FieldRef<"Booking", 'String'>
+  readonly nights: Prisma.FieldRef<"Booking", 'Int'>
+  readonly nightlyRate: Prisma.FieldRef<"Booking", 'Float'>
+  readonly cleaningFee: Prisma.FieldRef<"Booking", 'Float'>
+  readonly totalPrice: Prisma.FieldRef<"Booking", 'Float'>
+  readonly currency: Prisma.FieldRef<"Booking", 'String'>
   readonly status: Prisma.FieldRef<"Booking", 'String'>
+  readonly paymentStatus: Prisma.FieldRef<"Booking", 'String'>
+  readonly paymentMethod: Prisma.FieldRef<"Booking", 'String'>
+  readonly source: Prisma.FieldRef<"Booking", 'String'>
   readonly createdAt: Prisma.FieldRef<"Booking", 'DateTime'>
   readonly updatedAt: Prisma.FieldRef<"Booking", 'DateTime'>
 }

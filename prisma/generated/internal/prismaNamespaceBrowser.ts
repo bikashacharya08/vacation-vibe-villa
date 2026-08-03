@@ -52,6 +52,8 @@ export const AnyNull = runtime.AnyNull
 
 export const ModelName = {
   Admin: 'Admin',
+  Property: 'Property',
+  BlockedDate: 'BlockedDate',
   Booking: 'Booking',
   Message: 'Message'
 } as const
@@ -82,6 +84,37 @@ export const AdminScalarFieldEnum = {
 export type AdminScalarFieldEnum = (typeof AdminScalarFieldEnum)[keyof typeof AdminScalarFieldEnum]
 
 
+export const PropertyScalarFieldEnum = {
+  id: 'id',
+  name: 'name',
+  nightlyRate: 'nightlyRate',
+  cleaningFee: 'cleaningFee',
+  currency: 'currency',
+  maxGuests: 'maxGuests',
+  minStay: 'minStay',
+  bankName: 'bankName',
+  bankAccountName: 'bankAccountName',
+  bankAccountNumber: 'bankAccountNumber',
+  bankBranch: 'bankBranch',
+  bankSwift: 'bankSwift',
+  paymentInstructions: 'paymentInstructions',
+  updatedAt: 'updatedAt'
+} as const
+
+export type PropertyScalarFieldEnum = (typeof PropertyScalarFieldEnum)[keyof typeof PropertyScalarFieldEnum]
+
+
+export const BlockedDateScalarFieldEnum = {
+  id: 'id',
+  startDate: 'startDate',
+  endDate: 'endDate',
+  reason: 'reason',
+  createdAt: 'createdAt'
+} as const
+
+export type BlockedDateScalarFieldEnum = (typeof BlockedDateScalarFieldEnum)[keyof typeof BlockedDateScalarFieldEnum]
+
+
 export const BookingScalarFieldEnum = {
   id: 'id',
   name: 'name',
@@ -91,7 +124,15 @@ export const BookingScalarFieldEnum = {
   checkOut: 'checkOut',
   guests: 'guests',
   message: 'message',
+  nights: 'nights',
+  nightlyRate: 'nightlyRate',
+  cleaningFee: 'cleaningFee',
+  totalPrice: 'totalPrice',
+  currency: 'currency',
   status: 'status',
+  paymentStatus: 'paymentStatus',
+  paymentMethod: 'paymentMethod',
+  source: 'source',
   createdAt: 'createdAt',
   updatedAt: 'updatedAt'
 } as const

@@ -9,6 +9,8 @@
  * 🟢 You can import this file directly.
  */
 export type * from './models/Admin'
+export type * from './models/Property'
+export type * from './models/BlockedDate'
 export type * from './models/Booking'
 export type * from './models/Message'
 export type * from './commonInputTypes'

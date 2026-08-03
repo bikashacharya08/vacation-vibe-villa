@@ -23,6 +23,16 @@ export * from './enums';
  */
 export type Admin = Prisma.AdminModel
 /**
+ * Model Property
+ * 
+ */
+export type Property = Prisma.PropertyModel
+/**
+ * Model BlockedDate
+ * 
+ */
+export type BlockedDate = Prisma.BlockedDateModel
+/**
  * Model Booking
  * 
  */

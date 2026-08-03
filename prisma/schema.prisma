@@ -14,18 +14,51 @@ model Admin {
   createdAt DateTime @default(now())
 }
 
+model Property {
+  id                  Int      @id @default(autoincrement())
+  name                String   @default("Vacation Vibe Villa")
+  nightlyRate         Float    @default(12000)
+  cleaningFee         Float    @default(0)
+  currency            String   @default("NPR")
+  maxGuests           Int      @default(4)
+  minStay             Int      @default(1)
+  bankName            String   @default("")
+  bankAccountName     String   @default("")
+  bankAccountNumber   String   @default("")
+  bankBranch          String   @default("")
+  bankSwift           String   @default("")
+  paymentInstructions String   @default("Please transfer the total amount within 24 hours and reply with the payment screenshot. Your dates are held once booked.")
+  updatedAt           DateTime @updatedAt
+}
+
+model BlockedDate {
+  id        Int      @id @default(autoincrement())
+  startDate String
+  endDate   String
+  reason    String   @default("")
+  createdAt DateTime @default(now())
+}
+
 model Booking {
-  id         Int      @id @default(autoincrement())
-  name       String
-  email      String
-  phone      String
-  checkIn    String
-  checkOut   String
-  guests     Int
-  message    String   @default("")
-  status     String   @default("pending")
-  createdAt  DateTime @default(now())
-  updatedAt  DateTime @updatedAt
+  id            Int      @id @default(autoincrement())
+  name          String
+  email         String
+  phone         String
+  checkIn       String
+  checkOut      String
+  guests        Int
+  message       String   @default("")
+  nights        Int      @default(1)
+  nightlyRate   Float    @default(0)
+  cleaningFee   Float    @default(0)
+  totalPrice    Float    @default(0)
+  currency      String   @default("NPR")
+  status        String   @default("confirmed")
+  paymentStatus String   @default("awaiting_transfer")
+  paymentMethod String   @default("bank_transfer")
+  source        String   @default("website")
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
 }
 
 model Message {

@@ -1,3 +1,5 @@
+import { formatMoney } from "./booking";
+
 const ultraMsgInstanceId = process.env.ULTRAMSG_INSTANCE_ID;
 const ultraMsgToken = process.env.ULTRAMSG_TOKEN;
 const adminWhatsAppNumber = process.env.WHATSAPP_ADMIN_NUMBER;
@@ -11,25 +13,39 @@ export async function sendWhatsAppBookingNotification(data: {
   guests: number;
   message: string;
   id: number;
+  nights?: number;
+  totalPrice?: number;
+  currency?: string;
 }) {
   if (!ultraMsgInstanceId || !ultraMsgToken || !adminWhatsAppNumber) {
     console.log("WhatsApp notification skipped: ULTRAMSG_INSTANCE_ID, ULTRAMSG_TOKEN or WHATSAPP_ADMIN_NUMBER not configured");
     return;
   }
 
+  const total =
+    data.totalPrice != null && data.currency
+      ? formatMoney(data.totalPrice, data.currency)
+      : "—";
+
   const text = [
-    "🔔 *New Booking Request at Vacation Vibe Villa*",
+    "🏡 *New Instant Booking at Vacation Vibe Villa*",
     "",
+    `*ID:* #${data.id}`,
     `*Name:* ${data.name}`,
     `*Email:* ${data.email}`,
     `*Phone:* ${data.phone}`,
     `*Check-in:* ${data.checkIn}`,
     `*Check-out:* ${data.checkOut}`,
     `*Guests:* ${data.guests}`,
+    data.nights != null ? `*Nights:* ${data.nights}` : "",
+    `*Total:* ${total}`,
+    `*Payment:* Awaiting bank transfer`,
     `*Message:* ${data.message || "None"}`,
     "",
-    `View booking in admin: https://vacationvibevilla.com.np/admin`,
-  ].join("\n");
+    `Admin: https://vacationvibevilla.com.np/admin`,
+  ]
+    .filter(Boolean)
+    .join("\n");
 
   const url = `https://api.ultramsg.com/${ultraMsgInstanceId}/messages/chat`;
 
