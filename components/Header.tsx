@@ -72,7 +72,7 @@ export default function Header() {
             </a>
           </div>
           <div className="flex items-center gap-4 text-xs font-semibold tracking-[0.15em] uppercase">
-            <span>Direct Bookings Only</span>
+            <span className="text-gold">Instant Book · Live Calendar</span>
           </div>
         </div>
       </div>
@@ -127,11 +127,11 @@ export default function Header() {
               href="#booking"
               className={`min-h-[44px] flex items-center px-6 py-2.5 text-xs font-semibold tracking-[0.15em] uppercase transition-all duration-300 ${
                 scrolled
-                  ? "bg-charcoal text-white hover:bg-gold"
-                  : "bg-white text-charcoal hover:bg-gold hover:text-white"
+                  ? "bg-gold text-white hover:bg-charcoal"
+                  : "bg-gold text-white hover:bg-white hover:text-charcoal"
               }`}
             >
-              Reserve
+              Book now
             </a>
           </nav>
 
@@ -180,9 +180,9 @@ export default function Header() {
             <a
               href="#booking"
               onClick={() => setMenuOpen(false)}
-              className="mt-4 min-h-[48px] flex items-center bg-charcoal hover:bg-gold text-white px-10 py-3 text-sm font-semibold tracking-[0.2em] uppercase transition-all"
+              className="mt-4 min-h-[48px] flex items-center bg-gold hover:bg-charcoal text-white px-10 py-3 text-sm font-semibold tracking-[0.2em] uppercase transition-all"
             >
-              Reserve
+              Book now
             </a>
             <div className="w-full h-px bg-charcoal/10 my-2" />
             <a
