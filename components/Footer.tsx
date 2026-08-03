@@ -76,7 +76,7 @@ export default function Footer() {
                   </a>
                 </li>
               ))}
-              <li>Book direct — best rates guaranteed</li>
+
             </ul>
           </div>
         </div>
