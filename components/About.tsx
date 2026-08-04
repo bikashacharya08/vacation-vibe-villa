@@ -64,6 +64,21 @@ export default function About() {
                 buses stop right at our gate — and we can arrange airport pickups
                 too.
               </p>
+              <p className="text-stone text-base md:text-lg font-light leading-relaxed">
+                Planning a trip? Read{" "}
+                <a href="/stay-in-sauraha" className="text-gold hover:underline font-medium">
+                  where to stay in Sauraha
+                </a>
+                ,{" "}
+                <a href="/hotels-in-sauraha" className="text-gold hover:underline font-medium">
+                  hotels in Sauraha
+                </a>
+                , and{" "}
+                <a href="/chitwan-national-park-stay" className="text-gold hover:underline font-medium">
+                  stays near Chitwan National Park
+                </a>
+                .
+              </p>
 
               <a
                 href="https://airbnb.com/h/vacationvibevilla"

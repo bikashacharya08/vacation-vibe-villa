@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Reveal from "./Reveal";
 import { guides } from "@/lib/guides";
+import { localLandingPages } from "@/lib/site";
 
 export default function TravelGuides() {
   return (
@@ -19,6 +20,24 @@ export default function TravelGuides() {
             </p>
           </div>
         </Reveal>
+
+        <div className="grid md:grid-cols-3 gap-4 md:gap-6 max-w-5xl mx-auto mb-10 md:mb-14">
+          {localLandingPages.map((page, index) => (
+            <Reveal key={page.path} delay={index * 80}>
+              <Link
+                href={page.path}
+                className="group block bg-charcoal text-white rounded-2xl p-5 md:p-6 h-full hover:bg-gold transition-colors duration-300"
+              >
+                <p className="text-xs font-semibold tracking-[0.15em] uppercase text-gold group-hover:text-charcoal mb-2">
+                  Sauraha stay
+                </p>
+                <h3 className="font-display text-lg md:text-xl leading-snug">
+                  {page.title}
+                </h3>
+              </Link>
+            </Reveal>
+          ))}
+        </div>
 
         <div className="grid md:grid-cols-3 gap-6 md:gap-8 max-w-5xl mx-auto">
           {guides.map((post, index) => (

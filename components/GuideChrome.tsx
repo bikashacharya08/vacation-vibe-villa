@@ -10,7 +10,10 @@ export function GuideHeader() {
         >
           VACATION VIBE
         </Link>
-        <nav className="flex items-center gap-4 sm:gap-6 text-xs font-semibold tracking-[0.15em] uppercase">
+        <nav className="flex items-center gap-3 sm:gap-5 text-xs font-semibold tracking-[0.12em] uppercase">
+          <Link href="/stay-in-sauraha" className="text-stone hover:text-gold transition-colors hidden sm:inline">
+            Sauraha
+          </Link>
           <Link href="/guides" className="text-stone hover:text-gold transition-colors">
             Guides
           </Link>
@@ -31,6 +34,15 @@ export function GuideFooter() {
         <div className="flex flex-wrap gap-4">
           <Link href="/" className="hover:text-gold transition-colors">
             Home
+          </Link>
+          <Link href="/stay-in-sauraha" className="hover:text-gold transition-colors">
+            Stay in Sauraha
+          </Link>
+          <Link href="/hotels-in-sauraha" className="hover:text-gold transition-colors">
+            Hotels
+          </Link>
+          <Link href="/chitwan-national-park-stay" className="hover:text-gold transition-colors">
+            Near Park
           </Link>
           <Link href="/guides" className="hover:text-gold transition-colors">
             Travel Guides

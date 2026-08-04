@@ -1,35 +1,43 @@
 import type { MetadataRoute } from "next";
 import { guides } from "@/lib/guides";
+import { localLandingPages, site } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://www.vacationvibevilla.com.np";
   const now = new Date();
 
   const guideEntries: MetadataRoute.Sitemap = [
     {
-      url: `${baseUrl}/guides`,
+      url: `${site.baseUrl}/guides`,
       lastModified: now,
       changeFrequency: "weekly",
       priority: 0.8,
     },
     ...guides.map((guide) => ({
-      url: `${baseUrl}/guides/${guide.slug}`,
+      url: `${site.baseUrl}/guides/${guide.slug}`,
       lastModified: new Date(guide.dateModified),
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),
   ];
 
+  const localEntries: MetadataRoute.Sitemap = localLandingPages.map((page) => ({
+    url: `${site.baseUrl}${page.path}`,
+    lastModified: now,
+    changeFrequency: "monthly" as const,
+    priority: 0.85,
+  }));
+
   return [
     {
-      url: baseUrl,
+      url: site.baseUrl,
       lastModified: now,
       changeFrequency: "weekly",
       priority: 1.0,
     },
+    ...localEntries,
     ...guideEntries,
     {
-      url: `${baseUrl}/birds_of_cnp/`,
+      url: `${site.baseUrl}/birds_of_cnp/`,
       lastModified: now,
       changeFrequency: "monthly",
       priority: 0.5,

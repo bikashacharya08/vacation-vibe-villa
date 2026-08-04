@@ -3,8 +3,10 @@ import Link from "next/link";
 const links = [
   { href: "/#about", label: "About the Villa" },
   { href: "/#booking", label: "Book Your Stay" },
+  { href: "/stay-in-sauraha", label: "Where to Stay in Sauraha" },
+  { href: "/hotels-in-sauraha", label: "Hotels in Sauraha" },
+  { href: "/chitwan-national-park-stay", label: "Stay Near Chitwan National Park" },
   { href: "/guides", label: "Travel Guides" },
-  { href: "/#location", label: "Location in Sauraha" },
   { href: "/birds_of_cnp/", label: "Bird Book of Chitwan" },
 ];
 

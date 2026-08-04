@@ -11,9 +11,9 @@ const navLinksLeft = [
 
 const navLinksRight = [
   { label: "Safari", href: "/#ethical-safari" },
+  { label: "Sauraha", href: "/stay-in-sauraha" },
   { label: "Guides", href: "/guides" },
   { label: "Birds", href: "/birds_of_cnp/" },
-  { label: "Location", href: "/#location" },
   { label: "Book", href: "/#booking" },
 ];
 

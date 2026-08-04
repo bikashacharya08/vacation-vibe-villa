@@ -57,7 +57,22 @@ export default function GuidesIndexPage() {
             ))}
           </ul>
 
-          <div className="mt-12 p-6 md:p-8 rounded-2xl bg-charcoal text-white">
+          <div className="mt-12 grid sm:grid-cols-3 gap-4">
+            <Link href="/stay-in-sauraha" className="p-5 rounded-2xl bg-white border border-sand hover:border-gold/40 transition-colors">
+              <h2 className="font-display text-lg text-charcoal mb-1">Where to Stay in Sauraha</h2>
+              <p className="text-stone text-sm font-light">Villa vs hotel tips for first-time visitors.</p>
+            </Link>
+            <Link href="/hotels-in-sauraha" className="p-5 rounded-2xl bg-white border border-sand hover:border-gold/40 transition-colors">
+              <h2 className="font-display text-lg text-charcoal mb-1">Hotels in Sauraha</h2>
+              <p className="text-stone text-sm font-light">Compare lodging types and our private villa.</p>
+            </Link>
+            <Link href="/chitwan-national-park-stay" className="p-5 rounded-2xl bg-white border border-sand hover:border-gold/40 transition-colors">
+              <h2 className="font-display text-lg text-charcoal mb-1">Near the Park</h2>
+              <p className="text-stone text-sm font-light">Base yourself for safari, canoe, and birds.</p>
+            </Link>
+          </div>
+
+          <div className="mt-8 p-6 md:p-8 rounded-2xl bg-charcoal text-white">
             <h2 className="font-display text-2xl mb-3">Stay in Sauraha</h2>
             <p className="text-white/80 font-light mb-6">
               Book Vacation Vibe Villa for a quiet 2-bedroom base near the park —
