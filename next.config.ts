@@ -7,6 +7,21 @@ const nextConfig: NextConfig = {
     deviceSizes: [480, 768, 1024, 1280, 1536],
     imageSizes: [16, 32, 48, 64, 96, 128, 256],
   },
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "vacationvibevilla.com.np" }],
+        destination: "https://www.vacationvibevilla.com.np/:path*",
+        permanent: true,
+      },
+      {
+        source: "/birds_of_cnp",
+        destination: "/birds_of_cnp/",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {
@@ -23,6 +38,12 @@ const nextConfig: NextConfig = {
         source: "/images/(.*)",
         headers: [
           { key: "Cache-Control", value: "public, max-age=31536000, immutable" },
+        ],
+      },
+      {
+        source: "/admin/:path*",
+        headers: [
+          { key: "X-Robots-Tag", value: "noindex, nofollow" },
         ],
       },
     ];

@@ -1,25 +1,6 @@
+import Link from "next/link";
 import Reveal from "./Reveal";
-
-const posts = [
-  {
-    title: "Top 10 Activities in Chitwan and Sauraha",
-    category: "Activities",
-    desc: "From jeep safaris to canoe rides, jungle walks, and Tharu cultural dances — a complete guide to things to do.",
-    url: "https://infocnp.vercel.app/posts/top-activities.html",
-  },
-  {
-    title: "Wildlife Safari: What Animals Can You See?",
-    category: "Wildlife",
-    desc: "A guide to rhinos, tigers, elephants, gharials, and over 500 bird species in Chitwan National Park.",
-    url: "https://infocnp.vercel.app/posts/wildlife-safari.html",
-  },
-  {
-    title: "Best Time to Visit Chitwan and Sauraha",
-    category: "Planning",
-    desc: "Season-by-season guide to weather, wildlife sightings, and crowd levels — so you can plan the perfect trip.",
-    url: "https://infocnp.vercel.app/posts/best-time-to-visit.html",
-  },
-];
+import { guides } from "@/lib/guides";
 
 export default function TravelGuides() {
   return (
@@ -40,12 +21,10 @@ export default function TravelGuides() {
         </Reveal>
 
         <div className="grid md:grid-cols-3 gap-6 md:gap-8 max-w-5xl mx-auto">
-          {posts.map((post, index) => (
-            <Reveal key={post.title} delay={index * 100}>
-              <a
-                href={post.url}
-                target="_blank"
-                rel="noopener noreferrer"
+          {guides.map((post, index) => (
+            <Reveal key={post.slug} delay={index * 100}>
+              <Link
+                href={`/guides/${post.slug}`}
                 className="group block bg-cream border border-sand hover:border-gold/30 rounded-2xl p-6 md:p-8 transition-all duration-300 hover:shadow-lg hover:-translate-y-1 h-full"
               >
                 <span className="inline-block text-xs font-semibold tracking-[0.15em] uppercase text-gold bg-gold/10 px-3 py-1.5 rounded-full mb-4">
@@ -55,7 +34,7 @@ export default function TravelGuides() {
                   {post.title}
                 </h3>
                 <p className="text-stone text-sm md:text-base font-light leading-relaxed">
-                  {post.desc}
+                  {post.description}
                 </p>
                 <span className="inline-flex items-center gap-2 mt-5 text-xs font-semibold tracking-[0.2em] uppercase text-gold group-hover:gap-3 transition-all duration-300">
                   Read More
@@ -63,24 +42,31 @@ export default function TravelGuides() {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
                   </svg>
                 </span>
-              </a>
+              </Link>
             </Reveal>
           ))}
         </div>
 
         <Reveal delay={300}>
-          <div className="text-center mt-10 md:mt-16">
-            <a
-              href="https://infocnp.vercel.app/blog.html"
-              target="_blank"
-              rel="noopener noreferrer"
+          <div className="text-center mt-10 md:mt-16 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <Link
+              href="/guides"
               className="inline-flex items-center gap-2 bg-charcoal hover:bg-gold text-white px-8 py-4 text-xs font-semibold tracking-[0.2em] uppercase transition-colors duration-500 min-h-[48px]"
             >
-              Explore All Guides
+              All Travel Guides
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
               </svg>
-            </a>
+            </Link>
+            <Link
+              href="/birds_of_cnp/"
+              className="inline-flex items-center gap-2 border border-charcoal/20 hover:border-gold text-charcoal hover:text-gold px-8 py-4 text-xs font-semibold tracking-[0.2em] uppercase transition-colors duration-500 min-h-[48px]"
+            >
+              Bird Book of Chitwan
+              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </Link>
           </div>
         </Reveal>
       </div>

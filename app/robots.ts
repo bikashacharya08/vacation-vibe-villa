@@ -14,7 +14,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/admin/", "/api/"],
       },
     ],
-    sitemap: "https://vacationvibevilla.com.np/sitemap.xml",
-    host: "https://vacationvibevilla.com.np",
+    sitemap: "https://www.vacationvibevilla.com.np/sitemap.xml",
+    host: "https://www.vacationvibevilla.com.np",
   };
 }

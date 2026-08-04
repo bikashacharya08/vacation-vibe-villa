@@ -42,7 +42,7 @@ export async function sendWhatsAppBookingNotification(data: {
     `*Payment:* Awaiting bank transfer`,
     `*Message:* ${data.message || "None"}`,
     "",
-    `Admin: https://vacationvibevilla.com.np/admin`,
+    `Admin: https://www.vacationvibevilla.com.np/admin`,
   ]
     .filter(Boolean)
     .join("\n");

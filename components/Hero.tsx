@@ -35,21 +35,20 @@ export default function Hero() {
 
         <Reveal delay={400}>
           <p className="text-white/90 text-sm md:text-base font-medium tracking-wide mb-4 drop-shadow-md">
-            Private Villa &amp; Homestay in Sauraha, Chitwan
+            Private Villa &amp; Homestay near Chitwan National Park
           </p>
         </Reveal>
 
         <Reveal delay={500}>
           <p className="text-white/95 text-base sm:text-lg md:text-xl font-light max-w-2xl mx-auto mb-6 md:mb-8 px-2 sm:px-0 drop-shadow-lg">
-            One of the best places to stay in Sauraha — minutes from Chitwan
-            National Park. Authentic Nepali village life, jungle safari, nature,
-            and golden sunsets.
+            Stay in Sauraha just 5 minutes from the park — jungle safari, bird
+            watching, authentic Nepali village life, and golden sunsets.
           </p>
         </Reveal>
 
         <Reveal delay={700}>
           <a
-            href="#gallery"
+            href="/#gallery"
             className="min-h-[48px] inline-flex items-center justify-center text-white border-b border-white/50 px-4 py-2 text-xs font-semibold tracking-[0.2em] uppercase hover:border-white transition-colors duration-500"
           >
             Explore the Villa
@@ -59,7 +58,7 @@ export default function Hero() {
 
       <div className="absolute bottom-8 md:bottom-12 left-1/2 -translate-x-1/2 z-10 opacity-70">
         <a
-          href="#about"
+          href="/#about"
           aria-label="Scroll down to learn more"
           className="block p-2"
         >

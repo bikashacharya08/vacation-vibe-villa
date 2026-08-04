@@ -3,17 +3,18 @@
 import { useState, useEffect } from "react";
 
 const navLinksLeft = [
-  { label: "About", href: "#about" },
-  { label: "Activities", href: "#activities" },
-  { label: "Amenities", href: "#amenities" },
-  { label: "Gallery", href: "#gallery" },
+  { label: "About", href: "/#about" },
+  { label: "Activities", href: "/#activities" },
+  { label: "Amenities", href: "/#amenities" },
+  { label: "Gallery", href: "/#gallery" },
 ];
 
 const navLinksRight = [
-  { label: "Safari", href: "#ethical-safari" },
-  { label: "Guides", href: "#guides" },
-  { label: "Location", href: "#location" },
-  { label: "Book", href: "#booking" },
+  { label: "Safari", href: "/#ethical-safari" },
+  { label: "Guides", href: "/guides" },
+  { label: "Birds", href: "/birds_of_cnp/" },
+  { label: "Location", href: "/#location" },
+  { label: "Book", href: "/#booking" },
 ];
 
 const phoneNumber = "+977-9865345753";
@@ -100,7 +101,7 @@ export default function Header() {
 
           <div className="flex-shrink-0 flex justify-center flex-1 lg:flex-none">
             <a
-              href="#hero"
+              href="/"
               className="group flex items-center focus-visible:outline-offset-4"
               aria-label="Vacation Vibe Villa - Home"
             >

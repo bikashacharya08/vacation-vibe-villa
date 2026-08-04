@@ -1,10 +1,13 @@
 import Image from "next/image";
 
 const quickLinks = [
-  { label: "About", href: "#about" },
-  { label: "Amenities", href: "#amenities" },
-  { label: "Gallery", href: "#gallery" },
-  { label: "Reviews", href: "#reviews" },
+  { label: "About the Villa", href: "/#about" },
+  { label: "Villa Amenities", href: "/#amenities" },
+  { label: "Photo Gallery", href: "/#gallery" },
+  { label: "Guest Reviews", href: "/#reviews" },
+  { label: "Book Your Stay", href: "/#booking" },
+  { label: "Travel Guides", href: "/guides" },
+  { label: "Bird Book of Chitwan", href: "/birds_of_cnp/" },
   { label: "Airbnb Superhost", href: "https://airbnb.com/h/vacationvibevilla", external: true },
 ];
 
@@ -23,7 +26,7 @@ export default function Footer() {
           <div className="md:col-span-2">
             <Image
               src="/images/logo.png"
-              alt="Vacation Vibe Villa"
+              alt="Vacation Vibe Villa logo — homestay in Sauraha, Chitwan"
               width={200}
               height={100}
               className="w-40 sm:w-48 h-auto brightness-0 invert opacity-80 hover:opacity-100 transition-opacity duration-300"
@@ -86,7 +89,7 @@ export default function Footer() {
             &copy; {year} Vacation Vibe Villa — Sauraha, Chitwan, Nepal.
           </p>
           <div className="flex gap-6 text-sm">
-            <a href="#hero" className="hover:text-gold transition-colors duration-300">Back to top</a>
+            <a href="/#hero" className="hover:text-gold transition-colors duration-300">Back to top</a>
           </div>
         </div>
       </div>
