@@ -1,6 +1,7 @@
-﻿"use client";
+"use client";
 
 import { useState, useEffect } from "react";
+import Link from "next/link";
 
 const navLinksLeft = [
   { label: "About", href: "/#about" },
@@ -100,7 +101,7 @@ export default function Header() {
           </nav>
 
           <div className="flex-shrink-0 flex justify-center flex-1 lg:flex-none">
-            <a
+            <Link
               href="/"
               className="group flex items-center focus-visible:outline-offset-4"
               aria-label="Vacation Vibe Villa - Home"
@@ -110,7 +111,7 @@ export default function Header() {
               }`}>
                 VACATION VIBE
               </span>
-            </a>
+            </Link>
           </div>
 
           <nav className="hidden lg:flex items-center gap-8 flex-1 justify-end" aria-label="Secondary navigation">

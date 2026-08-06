@@ -49,7 +49,7 @@ body {
     flex-shrink: 0;
 }
 
-.brand-icon { font-size: 1.8rem; line-height: 1; }
+.brand-icon { width: 1.8rem; height: 1.8rem; object-fit: contain; flex-shrink: 0; display: block; }
 
 .brand-title {
     font-family: 'Lora', serif;
@@ -679,7 +679,7 @@ body {
 @media (max-width: 380px) {
     .topbar-inner { padding: 0.5rem 0.75rem; gap: 0.4rem; }
     .brand-title { font-size: 0.85rem; }
-    .brand-icon { font-size: 1.4rem; }
+    .brand-icon { width: 1.4rem; height: 1.4rem; }
     .bird-english { font-size: 0.9rem; }
     .bird-entry { padding: 0.5rem 0.3rem; }
 }

@@ -1,4 +1,4 @@
-﻿import Image from "next/image";
+import Image from "next/image";
 import Reveal from "./Reveal";
 import { HomeIcon, SunIcon, SparklesIcon, BuildingIcon } from "./Icons";
 
@@ -119,13 +119,13 @@ export default function About() {
             <div className="absolute top-0 right-0 w-64 h-64 bg-gold/5 rounded-full blur-3xl translate-x-1/2 -translate-y-1/2" />
             <div className="max-w-xl relative z-10">
               <p className="text-gold font-semibold text-xs tracking-[0.25em] uppercase mb-4">
-                Exclusive Experience
+                Free for Guests &amp; Guides
               </p>
               <h3 className="font-display text-2xl md:text-4xl text-charcoal mb-4">
                 Digital Bird Book of Chitwan
               </h3>
               <p className="text-stone text-base md:text-lg font-light leading-relaxed mb-8">
-                Explore the incredible avian biodiversity of Chitwan National Park with our custom digital field guide. Featuring over 200 species with stunning photography, scientific names, and Nepali translations. You can even install it on your device for offline use during your jungle walks!
+                Built by us for our guests and local guides — a free digital field guide to help you study the birds of Chitwan National Park. Over 200 species with photos, scientific names, and Nepali translations. Install it on your phone for offline use on jungle walks.
               </p>
               <a
                 href="/birds_of_cnp"
@@ -133,15 +133,21 @@ export default function About() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-charcoal hover:bg-gold text-white px-8 py-4 text-xs font-semibold tracking-[0.2em] uppercase transition-colors duration-500 min-h-[48px]"
               >
-                Explore Wildlife Guide
+                Open Bird Book
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
               </a>
             </div>
-            <div className="hidden md:flex items-center justify-center w-40 h-40 lg:w-48 lg:h-48 rounded-full border border-charcoal/10 relative bg-white group-hover:scale-105 transition-transform duration-700">
+            <div className="hidden md:flex items-center justify-center w-40 h-40 lg:w-48 lg:h-48 rounded-full border border-charcoal/10 relative bg-white group-hover:scale-105 transition-transform duration-700 overflow-hidden">
               <div className="absolute inset-2 rounded-full border border-gold/20" />
-              <span className="text-5xl lg:text-6xl absolute -translate-y-2" role="img" aria-label="Parrot">ðŸ¦œ</span>
+              <Image
+                src="/birds_of_cnp/images/icon-512.png"
+                alt="Bird Book of Chitwan"
+                width={96}
+                height={96}
+                className="relative z-10 w-20 h-20 lg:w-24 lg:h-24 object-contain"
+              />
             </div>
           </div>
         </Reveal>

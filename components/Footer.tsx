@@ -1,4 +1,5 @@
-﻿import Image from "next/image";
+import Image from "next/image";
+import Link from "next/link";
 
 const quickLinks = [
   { label: "About the Villa", href: "/#about" },
@@ -89,10 +90,10 @@ export default function Footer() {
 
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-center md:text-left">
-            &copy; {year} Vacation Vibe Villa â€” Sauraha, Chitwan, Nepal.
+            &copy; {year} Vacation Vibe Villa — Sauraha, Chitwan, Nepal.
           </p>
           <div className="flex gap-6 text-sm">
-            <a href="/#hero" className="hover:text-gold transition-colors duration-300">Back to top</a>
+            <Link href="/#hero" className="hover:text-gold transition-colors duration-300">Back to top</Link>
           </div>
         </div>
       </div>

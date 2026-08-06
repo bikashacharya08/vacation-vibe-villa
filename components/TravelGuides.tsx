@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import Reveal from "./Reveal";
 import { guides } from "@/lib/guides";
 import { localLandingPages } from "@/lib/site";

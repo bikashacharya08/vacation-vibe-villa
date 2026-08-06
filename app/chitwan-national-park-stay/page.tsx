@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { LocalPageLayout } from "@/components/LocalPageLayout";
 import { site } from "@/lib/site";

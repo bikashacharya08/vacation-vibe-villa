@@ -1,4 +1,4 @@
-﻿import type { MetadataRoute } from "next";
+import type { MetadataRoute } from "next";
 import { guides } from "@/lib/guides";
 import { localLandingPages, site } from "@/lib/site";
 
