@@ -15,10 +15,17 @@ const nextConfig: NextConfig = {
         destination: "https://www.vacationvibevilla.com.np/:path*",
         permanent: true,
       },
+    ];
+  },
+  async rewrites() {
+    return [
       {
         source: "/birds_of_cnp",
-        destination: "/birds_of_cnp/",
-        permanent: true,
+        destination: "/birds_of_cnp/index.html",
+      },
+      {
+        source: "/birds_of_cnp/",
+        destination: "/birds_of_cnp/index.html",
       },
     ];
   },
