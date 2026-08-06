@@ -128,7 +128,7 @@ export default function About() {
                 Explore the incredible avian biodiversity of Chitwan National Park with our custom digital field guide. Featuring over 200 species with stunning photography, scientific names, and Nepali translations. You can even install it on your device for offline use during your jungle walks!
               </p>
               <a
-                href="/birds_of_cnp/index.html"
+                href="/birds_of_cnp/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-charcoal hover:bg-gold text-white px-8 py-4 text-xs font-semibold tracking-[0.2em] uppercase transition-colors duration-500 min-h-[48px]"

@@ -85,9 +85,9 @@ export default function ChitwanParkStayPage() {
             <li>Guided jungle walks with licensed local guides</li>
             <li>Tharu cultural evenings</li>
             <li>Bird watching — start with our free{" "}
-              <Link href="/birds_of_cnp/" className="text-gold hover:underline">
+              <a href="/birds_of_cnp/" className="text-gold hover:underline">
                 Bird Book of Chitwan
-              </Link>
+              </a>
             </li>
           </ul>
           <p className="mt-4">

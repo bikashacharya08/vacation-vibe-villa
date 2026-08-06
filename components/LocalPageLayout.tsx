@@ -109,9 +109,9 @@ function RelatedLocalPages({ currentPath }: { currentPath: string }) {
           </Link>
         </li>
         <li>
-          <Link href="/birds_of_cnp/" className="text-charcoal hover:text-gold font-medium transition-colors">
+          <a href="/birds_of_cnp/" className="text-charcoal hover:text-gold font-medium transition-colors">
             Bird Book of Chitwan
-          </Link>
+          </a>
         </li>
       </ul>
     </div>

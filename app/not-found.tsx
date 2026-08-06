@@ -28,9 +28,15 @@ export default function NotFound() {
         <ul className="flex flex-col gap-3 text-sm">
           {links.map((link) => (
             <li key={link.href}>
-              <Link href={link.href} className="text-charcoal hover:text-gold transition-colors underline-offset-4 hover:underline">
-                {link.label}
-              </Link>
+              {link.href.startsWith("/birds_of_cnp") ? (
+                <a href={link.href} className="text-charcoal hover:text-gold transition-colors underline-offset-4 hover:underline">
+                  {link.label}
+                </a>
+              ) : (
+                <Link href={link.href} className="text-charcoal hover:text-gold transition-colors underline-offset-4 hover:underline">
+                  {link.label}
+                </Link>
+              )}
             </li>
           ))}
         </ul>

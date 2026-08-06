@@ -77,7 +77,7 @@ export default function TravelGuides() {
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
               </svg>
             </Link>
-            <Link
+            <a
               href="/birds_of_cnp/"
               className="inline-flex items-center gap-2 border border-charcoal/20 hover:border-gold text-charcoal hover:text-gold px-8 py-4 text-xs font-semibold tracking-[0.2em] uppercase transition-colors duration-500 min-h-[48px]"
             >
@@ -85,7 +85,7 @@ export default function TravelGuides() {
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
               </svg>
-            </Link>
+            </a>
           </div>
         </Reveal>
       </div>

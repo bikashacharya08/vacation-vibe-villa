@@ -47,9 +47,9 @@ export function GuideFooter() {
           <Link href="/guides" className="hover:text-gold transition-colors">
             Travel Guides
           </Link>
-          <Link href="/birds_of_cnp/" className="hover:text-gold transition-colors">
+          <a href="/birds_of_cnp/" className="hover:text-gold transition-colors">
             Bird Book
-          </Link>
+          </a>
           <Link href="/#booking" className="hover:text-gold transition-colors">
             Book Stay
           </Link>

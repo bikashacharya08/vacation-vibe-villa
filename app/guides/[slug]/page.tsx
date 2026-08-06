@@ -159,12 +159,12 @@ export default async function GuidePage({ params }: Props) {
               >
                 View Location
               </Link>
-              <Link
+              <a
                 href="/birds_of_cnp/"
                 className="inline-flex items-center border border-charcoal/15 hover:border-gold text-charcoal px-6 py-3 text-xs font-semibold tracking-[0.2em] uppercase transition-colors min-h-[48px]"
               >
                 Bird Book
-              </Link>
+              </a>
             </div>
           </aside>
 
