@@ -25,7 +25,8 @@ const securityHeaders = [
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
       "img-src 'self' data: blob: https:",
       "font-src 'self' data: https://fonts.gstatic.com",
-      "connect-src 'self' https://va.vercel-scripts.com https://vitals.vercel-insights.com",
+      "connect-src 'self' https://va.vercel-scripts.com https://vitals.vercel-insights.com https://en.wikipedia.org https://upload.wikimedia.org",
+      "frame-src 'self' https://www.google.com https://maps.google.com",
       "frame-ancestors 'self'",
       "base-uri 'self'",
       "form-action 'self'",
@@ -50,11 +51,12 @@ const nextConfig: NextConfig = {
         destination: "https://www.vacationvibevilla.com.np/:path*",
         permanent: true,
       },
-      {
-        source: "/birds_of_cnp",
-        destination: "/birds_of_cnp/",
-        permanent: true,
-      },
+    ];
+  },
+  async rewrites() {
+    return [
+      { source: "/birds_of_cnp", destination: "/birds_of_cnp/index.html" },
+      { source: "/birds_of_cnp/", destination: "/birds_of_cnp/index.html" },
     ];
   },
   async headers() {
