@@ -1,4 +1,4 @@
-import Image from "next/image";
+﻿import Image from "next/image";
 
 const quickLinks = [
   { label: "About the Villa", href: "/#about" },
@@ -10,7 +10,7 @@ const quickLinks = [
   { label: "Hotels in Sauraha", href: "/hotels-in-sauraha" },
   { label: "Stay Near Chitwan National Park", href: "/chitwan-national-park-stay" },
   { label: "Travel Guides", href: "/guides" },
-  { label: "Bird Book of Chitwan", href: "/birds_of_cnp/" },
+  { label: "Bird Book of Chitwan", href: "/birds_of_cnp" },
   { label: "Airbnb Superhost", href: "https://airbnb.com/h/vacationvibevilla", external: true },
 ];
 
@@ -29,13 +29,13 @@ export default function Footer() {
           <div className="md:col-span-2">
             <Image
               src="/images/logo.png"
-              alt="Vacation Vibe Villa logo — homestay in Sauraha, Chitwan"
+              alt="Vacation Vibe Villa logo â€” homestay in Sauraha, Chitwan"
               width={200}
               height={100}
               className="w-40 sm:w-48 h-auto brightness-0 invert opacity-80 hover:opacity-100 transition-opacity duration-300"
             />
             <p className="text-sm leading-relaxed max-w-sm">
-              Your home away from home in Sauraha, Chitwan — gateway to Chitwan
+              Your home away from home in Sauraha, Chitwan â€” gateway to Chitwan
               National Park and authentic Nepali village life.
             </p>
           </div>
@@ -89,7 +89,7 @@ export default function Footer() {
 
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-center md:text-left">
-            &copy; {year} Vacation Vibe Villa — Sauraha, Chitwan, Nepal.
+            &copy; {year} Vacation Vibe Villa â€” Sauraha, Chitwan, Nepal.
           </p>
           <div className="flex gap-6 text-sm">
             <a href="/#hero" className="hover:text-gold transition-colors duration-300">Back to top</a>

@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 
 const links = [
   { href: "/#about", label: "About the Villa" },
@@ -7,7 +7,7 @@ const links = [
   { href: "/hotels-in-sauraha", label: "Hotels in Sauraha" },
   { href: "/chitwan-national-park-stay", label: "Stay Near Chitwan National Park" },
   { href: "/guides", label: "Travel Guides" },
-  { href: "/birds_of_cnp/", label: "Bird Book of Chitwan" },
+  { href: "/birds_of_cnp", label: "Bird Book of Chitwan" },
 ];
 
 export default function NotFound() {

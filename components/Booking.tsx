@@ -110,18 +110,18 @@ export default function Booking() {
           Book your stay
         </p>
         <h2 className="font-display text-3xl md:text-4xl text-white leading-tight mb-3">
-          Simple booking
+          Request your stay
         </h2>
         <p className="text-white/70 text-base mb-10 font-light">
-          Send your dates — we&apos;ll call or message you to confirm.
+          Send your dates — we confirm availability and message you back.
         </p>
 
         <Reveal delay={150}>
           {done ? (
             <div className="bg-black/40 backdrop-blur-sm border border-white/20 rounded-xl p-8 text-white">
-              <p className="font-display text-2xl text-gold mb-3">Thank you!</p>
+              <p className="font-display text-2xl text-gold mb-3">Request received</p>
               <p className="text-white/80 font-light leading-relaxed mb-6">
-                We received your request and will contact you shortly on the number you provided.
+                Thanks — your stay is pending confirmation. We&apos;ll check availability and contact you shortly on the number you provided.
               </p>
               <a
                 href={whatsappLink}
@@ -246,7 +246,7 @@ export default function Booking() {
                   disabled={sending}
                   className="w-full min-h-[52px] bg-white hover:bg-gold text-charcoal hover:text-white text-xs font-semibold tracking-[0.2em] uppercase rounded-lg transition-colors disabled:opacity-50"
                 >
-                  {sending ? "Sending…" : "Request booking"}
+                  {sending ? "Sending…" : "Send booking request"}
                 </button>
               </form>
             </div>

@@ -1,4 +1,4 @@
-import type { MetadataRoute } from "next";
+﻿import type { MetadataRoute } from "next";
 import { guides } from "@/lib/guides";
 import { localLandingPages, site } from "@/lib/site";
 
@@ -37,7 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...localEntries,
     ...guideEntries,
     {
-      url: `${site.baseUrl}/birds_of_cnp/`,
+      url: `${site.baseUrl}/birds_of_cnp`,
       lastModified: now,
       changeFrequency: "monthly",
       priority: 0.5,

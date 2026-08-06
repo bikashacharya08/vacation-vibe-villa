@@ -2,11 +2,11 @@
   "name": "Bird Book of Chitwan",
   "short_name": "Bird Book",
   "description": "A field guide to the birds of Chitwan National Park — 200+ species with photos, names in English, Scientific & Nepali.",
-  "start_url": "/birds_of_cnp/",
+  "start_url": "/birds_of_cnp",
   "display": "standalone",
   "background_color": "#faf7f2",
   "theme_color": "#2d6a4f",
   "icons": [
-    { "src": "images/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    { "src": "/birds_of_cnp/images/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
   ]
 }

@@ -1,4 +1,4 @@
-import Image from "next/image";
+﻿import Image from "next/image";
 import Reveal from "./Reveal";
 import { HomeIcon, SunIcon, SparklesIcon, BuildingIcon } from "./Icons";
 
@@ -48,7 +48,7 @@ export default function About() {
             <Reveal delay={200} className="flex flex-col gap-5">
               <p className="text-stone text-base md:text-lg font-light leading-relaxed">
                 Vacation Vibe Villa is a cozy 2-bedroom private villa and homestay
-                on Bacchauli Road, Ratnanagar, Sauraha, Chitwan — one of the best
+                on Bacchauli Road, Ratnanagar, Sauraha, Chitwan â€” one of the best
                 places to stay near Chitwan National Park. With a fully equipped
                 kitchen, comfortable living room, and a balcony overlooking
                 greenery, it is a peaceful alternative to busy Sauraha hotels.
@@ -61,7 +61,7 @@ export default function About() {
               </p>
               <p className="text-stone text-base md:text-lg font-light leading-relaxed">
                 Up to 4 guests can stay comfortably. Tourist
-                buses stop right at our gate — and we can arrange airport pickups
+                buses stop right at our gate â€” and we can arrange airport pickups
                 too.
               </p>
               <p className="text-stone text-base md:text-lg font-light leading-relaxed">
@@ -128,7 +128,7 @@ export default function About() {
                 Explore the incredible avian biodiversity of Chitwan National Park with our custom digital field guide. Featuring over 200 species with stunning photography, scientific names, and Nepali translations. You can even install it on your device for offline use during your jungle walks!
               </p>
               <a
-                href="/birds_of_cnp/"
+                href="/birds_of_cnp"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-charcoal hover:bg-gold text-white px-8 py-4 text-xs font-semibold tracking-[0.2em] uppercase transition-colors duration-500 min-h-[48px]"
@@ -141,7 +141,7 @@ export default function About() {
             </div>
             <div className="hidden md:flex items-center justify-center w-40 h-40 lg:w-48 lg:h-48 rounded-full border border-charcoal/10 relative bg-white group-hover:scale-105 transition-transform duration-700">
               <div className="absolute inset-2 rounded-full border border-gold/20" />
-              <span className="text-5xl lg:text-6xl absolute -translate-y-2" role="img" aria-label="Parrot">🦜</span>
+              <span className="text-5xl lg:text-6xl absolute -translate-y-2" role="img" aria-label="Parrot">ðŸ¦œ</span>
             </div>
           </div>
         </Reveal>

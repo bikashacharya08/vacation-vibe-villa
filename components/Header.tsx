@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState, useEffect } from "react";
 
@@ -13,7 +13,7 @@ const navLinksRight = [
   { label: "Safari", href: "/#ethical-safari" },
   { label: "Sauraha", href: "/stay-in-sauraha" },
   { label: "Guides", href: "/guides" },
-  { label: "Birds", href: "/birds_of_cnp/" },
+  { label: "Birds", href: "/birds_of_cnp" },
   { label: "Book", href: "/#booking" },
 ];
 

@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 
 export function GuideHeader() {
   return (
@@ -30,7 +30,7 @@ export function GuideFooter() {
   return (
     <footer className="bg-charcoal text-white/70 px-6 py-10 mt-auto">
       <div className="max-w-3xl mx-auto flex flex-col sm:flex-row justify-between gap-4 text-sm">
-        <p>Vacation Vibe Villa — Sauraha, Chitwan, Nepal</p>
+        <p>Vacation Vibe Villa â€” Sauraha, Chitwan, Nepal</p>
         <div className="flex flex-wrap gap-4">
           <Link href="/" className="hover:text-gold transition-colors">
             Home
@@ -47,7 +47,7 @@ export function GuideFooter() {
           <Link href="/guides" className="hover:text-gold transition-colors">
             Travel Guides
           </Link>
-          <a href="/birds_of_cnp/" className="hover:text-gold transition-colors">
+          <a href="/birds_of_cnp" className="hover:text-gold transition-colors">
             Bird Book
           </a>
           <Link href="/#booking" className="hover:text-gold transition-colors">

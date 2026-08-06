@@ -8,7 +8,7 @@ function getSecret(): string {
 }
 
 export function signToken(adminId: number) {
-  return jwt.sign({ id: adminId }, getSecret(), { expiresIn: "7d" });
+  return jwt.sign({ id: adminId }, getSecret(), { expiresIn: "1d" });
 }
 
 export function verifyToken(token: string) {
@@ -32,7 +32,7 @@ export function setAuthCookie(response: NextResponse, token: string) {
     secure: process.env.NODE_ENV === "production",
     sameSite: "lax",
     path: "/",
-    maxAge: 60 * 60 * 24 * 7,
+    maxAge: 60 * 60 * 24,
   });
 }
 

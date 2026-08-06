@@ -3,6 +3,7 @@ import { z } from "zod";
 import { withDb } from "@/lib/prisma";
 import { sendContactNotification } from "@/lib/email";
 import { errorResponse, corsResponse, withCors } from "@/lib/api-utils";
+import { clientIp, rateLimit } from "@/lib/rate-limit";
 
 const schema = z.object({
   firstName: z.string().min(1).max(100),
@@ -18,6 +19,15 @@ export async function OPTIONS(request: NextRequest) {
 export async function POST(request: NextRequest) {
   try {
     const origin = request.headers.get("origin");
+    const ip = clientIp(request);
+    const limited = rateLimit(`contact:${ip}`, 8, 60 * 60 * 1000);
+    if (!limited.ok) {
+      return withCors(
+        errorResponse("Too many messages. Please try again later or use WhatsApp.", 429),
+        origin
+      );
+    }
+
     const body = await request.json();
 
     if (body.website !== undefined && body.website !== "") {

@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import type { ReactNode } from "react";
 import { GuideFooter, GuideHeader } from "@/components/GuideChrome";
 import { localLandingPages, site } from "@/lib/site";
@@ -58,7 +58,7 @@ function StayCta() {
         Book Vacation Vibe Villa
       </h2>
       <p className="text-white/80 font-light leading-relaxed mb-6">
-        2-bedroom private villa in Sauraha — kitchen, WiFi, balcony, free parking,
+        2-bedroom private villa in Sauraha â€” kitchen, WiFi, balcony, free parking,
         and help arranging ethical safaris. Up to 4 guests. Book direct for the
         best rates.
       </p>
@@ -109,7 +109,7 @@ function RelatedLocalPages({ currentPath }: { currentPath: string }) {
           </Link>
         </li>
         <li>
-          <a href="/birds_of_cnp/" className="text-charcoal hover:text-gold font-medium transition-colors">
+          <a href="/birds_of_cnp" className="text-charcoal hover:text-gold font-medium transition-colors">
             Bird Book of Chitwan
           </a>
         </li>
@@ -143,7 +143,7 @@ function NapBlock() {
         <a href={site.airbnbUrl} target="_blank" rel="noopener noreferrer" className="hover:text-gold">
           Airbnb listing
         </a>
-        {" · "}
+        {" Â· "}
         <a href={site.baseUrl} className="hover:text-gold">
           Official website
         </a>

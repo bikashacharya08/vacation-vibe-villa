@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { LocalPageLayout } from "@/components/LocalPageLayout";
 import { site } from "@/lib/site";
@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 const path = "/chitwan-national-park-stay";
 const title = "Stay Near Chitwan National Park in Sauraha";
 const description =
-  "Stay near Chitwan National Park — Vacation Vibe Villa in Sauraha is a private villa & homestay minutes from jeep safari, canoeing, and bird watching.";
+  "Stay near Chitwan National Park â€” Vacation Vibe Villa in Sauraha is a private villa & homestay minutes from jeep safari, canoeing, and bird watching.";
 
 export const metadata: Metadata = {
   title,
@@ -53,7 +53,7 @@ export default function ChitwanParkStayPage() {
       <p className="text-stone text-lg font-light leading-relaxed mb-10 border-l-4 border-gold pl-5">
         Chitwan National Park is Nepal&apos;s first national park and a UNESCO World
         Heritage Site. The most practical place to stay for most visitors is
-        Sauraha — and Vacation Vibe Villa puts you minutes from the action.
+        Sauraha â€” and Vacation Vibe Villa puts you minutes from the action.
       </p>
 
       <div className="space-y-10 text-stone font-light leading-relaxed text-base md:text-[1.05rem]">
@@ -68,7 +68,7 @@ export default function ChitwanParkStayPage() {
             transit fatigue, and more time for wildlife and sunsets.
           </p>
           <p>
-            Vacation Vibe Villa is on Bacchauli Road in Ratnanagar, Sauraha —
+            Vacation Vibe Villa is on Bacchauli Road in Ratnanagar, Sauraha â€”
             roughly a five-minute connection to park activities. You return each
             evening to a private villa with kitchen, balcony, and quiet outdoor
             space.
@@ -84,14 +84,14 @@ export default function ChitwanParkStayPage() {
             <li>Canoeing along the Rapti for crocodiles and birds</li>
             <li>Guided jungle walks with licensed local guides</li>
             <li>Tharu cultural evenings</li>
-            <li>Bird watching — start with our free{" "}
-              <a href="/birds_of_cnp/" className="text-gold hover:underline">
+            <li>Bird watching â€” start with our free{" "}
+              <a href="/birds_of_cnp" className="text-gold hover:underline">
                 Bird Book of Chitwan
               </a>
             </li>
           </ul>
           <p className="mt-4">
-            We promote <strong className="text-charcoal font-medium">ethical safaris</strong> —
+            We promote <strong className="text-charcoal font-medium">ethical safaris</strong> â€”
             jeep and walking experiences that respect wildlife. Read more on our{" "}
             <Link href="/#ethical-safari" className="text-gold hover:underline">
               ethical safari
@@ -111,7 +111,7 @@ export default function ChitwanParkStayPage() {
           <p className="mb-4">
             Many guests fly or bus to Bharatpur, then continue to Sauraha by local
             transfer. Tourist buses from Kathmandu and Pokhara often stop in
-            Sauraha — sometimes right near local homes, including near our gate.
+            Sauraha â€” sometimes right near local homes, including near our gate.
             Tell us your arrival plan when you book and we can advise on timing and
             optional airport pickup.
           </p>
@@ -134,7 +134,7 @@ export default function ChitwanParkStayPage() {
             When to visit Chitwan
           </h2>
           <p>
-            October–March is the most popular window for comfortable safari weather.
+            Octoberâ€“March is the most popular window for comfortable safari weather.
             Spring is hotter; monsoon is greener and quieter. Details in our{" "}
             <Link href="/guides/best-time-to-visit-chitwan" className="text-gold hover:underline">
               best time to visit Chitwan

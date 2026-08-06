@@ -1,5 +1,6 @@
 const CACHE = 'birdbook-v1';
 const ASSETS = [
+    '/birds_of_cnp',
     '/birds_of_cnp/',
     '/birds_of_cnp/index.html',
     '/birds_of_cnp/style.css',

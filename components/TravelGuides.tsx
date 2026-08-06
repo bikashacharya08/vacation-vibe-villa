@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import Reveal from "./Reveal";
 import { guides } from "@/lib/guides";
 import { localLandingPages } from "@/lib/site";
@@ -78,7 +78,7 @@ export default function TravelGuides() {
               </svg>
             </Link>
             <a
-              href="/birds_of_cnp/"
+              href="/birds_of_cnp"
               className="inline-flex items-center gap-2 border border-charcoal/20 hover:border-gold text-charcoal hover:text-gold px-8 py-4 text-xs font-semibold tracking-[0.2em] uppercase transition-colors duration-500 min-h-[48px]"
             >
               Bird Book of Chitwan
