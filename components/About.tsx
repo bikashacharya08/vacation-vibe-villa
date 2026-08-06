@@ -139,15 +139,51 @@ export default function About() {
                 </svg>
               </a>
             </div>
-            <div className="hidden md:flex items-center justify-center w-40 h-40 lg:w-48 lg:h-48 rounded-full border border-charcoal/10 relative bg-white group-hover:scale-105 transition-transform duration-700 overflow-hidden">
-              <div className="absolute inset-2 rounded-full border border-gold/20" />
-              <Image
-                src="/birds_of_cnp/images/icon-512.png"
-                alt="Bird Book of Chitwan"
-                width={96}
-                height={96}
-                className="relative z-10 w-20 h-20 lg:w-24 lg:h-24 object-contain"
-              />
+            <div
+              className="hidden md:flex relative shrink-0 w-[11rem] h-[14rem] lg:w-[13rem] lg:h-[16.5rem] items-end justify-center perspective-[800px]"
+              aria-hidden="true"
+            >
+              <div className="absolute bottom-2 w-28 h-4 bg-charcoal/10 blur-md rounded-full" />
+              <div className="relative w-[9.5rem] h-[12.5rem] lg:w-[11rem] lg:h-[14.5rem] transition-transform duration-700 ease-out group-hover:-translate-y-2 group-hover:rotate-[-2deg]" style={{ transformStyle: "preserve-3d" }}>
+                <div className="absolute left-0 top-1 bottom-1 w-2.5 rounded-l-sm bg-gradient-to-b from-[#1a4a35] via-[#245a42] to-[#163d2c] shadow-inner" />
+                <div className="absolute inset-y-0 left-2 right-0 rounded-r-md rounded-l-sm overflow-hidden shadow-2xl shadow-charcoal/25 border border-[#1a4a35]/20">
+                  <div className="absolute inset-0 bg-gradient-to-br from-[#3d8b65] via-[#2d6a4f] to-[#1e4d38]" />
+                  <div className="absolute inset-0 opacity-30 bg-[radial-gradient(ellipse_at_30%_20%,rgba(255,255,255,0.35),transparent_55%)]" />
+                  <div className="absolute inset-2.5 border border-gold/35 rounded-sm pointer-events-none" />
+                  <div className="absolute inset-3.5 border border-white/10 rounded-sm pointer-events-none" />
+                  <div className="relative h-full flex flex-col items-center justify-between px-3 py-4 text-center">
+                    <div>
+                      <p className="text-[0.55rem] lg:text-[0.6rem] tracking-[0.28em] uppercase text-gold/90 font-semibold">Chitwan</p>
+                      <p className="mt-1 font-display text-[0.95rem] lg:text-[1.1rem] leading-tight text-white">
+                        Digital
+                        <br />
+                        Bird Book
+                      </p>
+                    </div>
+                    <svg viewBox="0 0 120 90" className="w-16 h-12 lg:w-20 lg:h-14 text-white/95 drop-shadow-sm" fill="currentColor" aria-hidden="true">
+                      <ellipse cx="52" cy="58" rx="28" ry="12" transform="rotate(-8 52 58)" opacity="0.95" />
+                      <path d="M70 42c8-18 28-22 38-14-10 6-18 16-26 22-4 3-9 4-12 2z" />
+                      <circle cx="88" cy="36" r="9" />
+                      <path d="M96 34l14 4-14 5z" />
+                      <circle cx="91" cy="34" r="1.6" fill="#1e4d38" />
+                      <path d="M28 62c-10 4-18 6-24 4 6-6 14-10 22-12z" opacity="0.9" />
+                      <path d="M40 50c6-10 4-18-2-22 8 2 14 12 10 24z" opacity="0.85" />
+                    </svg>
+                    <div>
+                      <div className="mx-auto mb-1.5 h-px w-10 bg-gold/50" />
+                      <p className="text-[0.5rem] lg:text-[0.55rem] tracking-[0.2em] uppercase text-white/70 font-medium">
+                        200+ Species
+                      </p>
+                      <p className="mt-0.5 text-[0.45rem] tracking-[0.12em] uppercase text-gold/80">
+                        Field Guide
+                      </p>
+                    </div>
+                  </div>
+                  <div className="absolute top-0 bottom-0 left-0 w-3 bg-gradient-to-r from-black/25 to-transparent" />
+                  <div className="absolute top-0 right-0 w-8 h-full bg-gradient-to-l from-black/10 to-transparent" />
+                </div>
+                <div className="absolute -right-1 top-2 bottom-2 w-1.5 rounded-r-sm bg-gradient-to-b from-[#e8e0d0] via-[#f5f0e6] to-[#ddd4c4] border border-charcoal/10 shadow-sm" />
+              </div>
             </div>
           </div>
         </Reveal>
