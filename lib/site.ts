@@ -21,7 +21,7 @@ export const site = {
     "https://www.google.com/maps/place/Vacation+Vibe+Villa/@27.5851955,84.502559,17z",
   airbnbUrl: "https://airbnb.com/h/vacationvibevilla",
   whatsappUrl:
-    "https://wa.me/9779865345753?text=Namaste!%20I'm%20interested%20in%20booking%20Vacation%20Vibe%20Villa.%20Is%20this%20place%20available%20for%20my%20dates%3F",
+    "https://wa.me/9779713992974?text=Namaste!%20I'm%20interested%20in%20booking%20Vacation%20Vibe%20Villa.%20Is%20this%20place%20available%20for%20my%20dates%3F",
 } as const;
 
 export const localLandingPages = [

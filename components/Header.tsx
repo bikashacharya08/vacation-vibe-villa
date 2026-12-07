@@ -19,8 +19,9 @@ const navLinksRight = [
 ];
 
 const phoneNumber = "+977-9865345753";
+const whatsappNumber = "+977-9713992974";
 const whatsappLink =
-  "https://wa.me/9779865345753?text=Namaste!%20I'm%20interested%20in%20booking%20Vacation%20Vibe%20Villa.%20Is%20this%20place%20available%20for%20my%20dates%3F";
+  "https://wa.me/9779713992974?text=Namaste!%20I'm%20interested%20in%20booking%20Vacation%20Vibe%20Villa.%20Is%20this%20place%20available%20for%20my%20dates%3F";
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -71,7 +72,7 @@ export default function Header() {
               <svg className="w-4 h-4 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
               </svg>
-              {phoneNumber}
+              {whatsappNumber}
             </a>
           </div>
           <div className="flex items-center gap-4 text-xs font-semibold tracking-[0.15em] uppercase">
@@ -179,7 +180,7 @@ export default function Header() {
               className="min-h-[44px] flex items-center gap-2 text-sm font-semibold tracking-wide text-charcoal hover:text-gold transition-colors"
               aria-label="Chat with us on WhatsApp"
             >
-              WhatsApp: {phoneNumber}
+              WhatsApp: {whatsappNumber}
             </a>
           </nav>
         </div>

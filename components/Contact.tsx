@@ -28,7 +28,7 @@ const contactInfo = [
 ];
 
 const whatsappLink =
-  "https://wa.me/9779865345753?text=Namaste!%20I'm%20interested%20in%20booking%20Vacation%20Vibe%20Villa.%20Is%20this%20place%20available%20for%20my%20dates%3F";
+  "https://wa.me/9779713992974?text=Namaste!%20I'm%20interested%20in%20booking%20Vacation%20Vibe%20Villa.%20Is%20this%20place%20available%20for%20my%20dates%3F";
 
 import Reveal from "./Reveal";
 
@@ -169,7 +169,7 @@ export default function Contact() {
                     <p className="leading-relaxed font-light">
                       The host will contact you within 12 hours. If you want faster contact, you can text directly on WhatsApp:
                       <br/>
-                      <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="text-gold font-medium hover:underline mt-2 inline-block tracking-widest">+977-9865345753</a>
+                      <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="text-gold font-medium hover:underline mt-2 inline-block tracking-widest">+977-9713992974</a>
                     </p>
                   </div>
                 </Reveal>

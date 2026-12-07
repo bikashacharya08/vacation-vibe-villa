@@ -167,7 +167,7 @@ export default function HomeJsonLd() {
         name: "How do I book Vacation Vibe Villa in Sauraha?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Book direct on www.vacationvibevilla.com.np for the best rates, or contact via WhatsApp at +977-9865345753. Direct bookings are preferred.",
+          text: "Book direct on www.vacationvibevilla.com.np for the best rates, or contact via WhatsApp at +977-9713992974. Direct bookings are preferred.",
         },
       },
     ],

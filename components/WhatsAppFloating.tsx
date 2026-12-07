@@ -1,6 +1,6 @@
 export default function WhatsAppFloating() {
   const whatsappLink =
-    "https://wa.me/9779865345753?text=Namaste!%20I'm%20interested%20in%20booking%20Vacation%20Vibe%20Villa.%20Is%20this%20place%20available%20for%20my%20dates%3F";
+    "https://wa.me/9779713992974?text=Namaste!%20I'm%20interested%20in%20booking%20Vacation%20Vibe%20Villa.%20Is%20this%20place%20available%20for%20my%20dates%3F";
 
   return (
     <a

@@ -138,23 +138,21 @@ export async function PATCH(request: NextRequest) {
       parsed.data.status &&
       (parsed.data.status === "confirmed" || parsed.data.status === "cancelled")
     ) {
-      (async () => {
-        try {
-          await sendBookingStatusEmail({
-            name: booking.name,
-            email: booking.email,
-            checkIn: booking.checkIn,
-            checkOut: booking.checkOut,
-            guests: booking.guests,
-            status: parsed.data.status as "confirmed" | "cancelled",
-            totalPrice: booking.totalPrice,
-            currency: booking.currency,
-            nights: booking.nights,
-          });
-        } catch (err) {
-          console.error("Failed to send booking status email:", err);
-        }
-      })();
+      try {
+        await sendBookingStatusEmail({
+          name: booking.name,
+          email: booking.email,
+          checkIn: booking.checkIn,
+          checkOut: booking.checkOut,
+          guests: booking.guests,
+          status: parsed.data.status as "confirmed" | "cancelled",
+          totalPrice: booking.totalPrice,
+          currency: booking.currency,
+          nights: booking.nights,
+        });
+      } catch (err) {
+        console.error("Failed to send booking status email:", err);
+      }
     }
 
     return withCors(NextResponse.json(booking), origin);

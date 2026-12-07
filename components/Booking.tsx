@@ -5,7 +5,7 @@ import Image from "next/image";
 import Reveal from "./Reveal";
 
 const whatsappLink =
-  "https://wa.me/9779865345753?text=Namaste!%20I%27d%20like%20to%20book%20Vacation%20Vibe%20Villa.";
+  "https://wa.me/9779713992974?text=Namaste!%20I%27d%20like%20to%20book%20Vacation%20Vibe%20Villa.";
 
 interface FormState {
   name: string;

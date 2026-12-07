@@ -107,7 +107,7 @@ export default function Activities() {
               <div className="relative">
                 <div className="absolute left-6 md:left-8 top-0 bottom-0 w-px bg-gold/30" />
                 <div className="space-y-8 md:space-y-10">
-                  {itinerary.map((day, index) => (
+                  {itinerary.map((day) => (
                     <div key={day.day} className="relative pl-16 md:pl-20">
                       <div className="absolute left-0 top-0 w-12 h-12 md:w-16 md:h-16 rounded-full bg-gold text-charcoal flex items-center justify-center font-display font-bold text-sm md:text-base shadow-lg">
                         {day.day.replace("Day ", "D")}

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import Reveal from "./Reveal";
 
 export default function Hero() {
@@ -47,23 +48,23 @@ export default function Hero() {
         </Reveal>
 
         <Reveal delay={700}>
-          <a
+          <Link
             href="/#gallery"
             className="min-h-[48px] inline-flex items-center justify-center text-white border-b border-white/50 px-4 py-2 text-xs font-semibold tracking-[0.2em] uppercase hover:border-white transition-colors duration-500"
           >
             Explore the Villa
-          </a>
+          </Link>
         </Reveal>
       </div>
 
       <div className="absolute bottom-8 md:bottom-12 left-1/2 -translate-x-1/2 z-10 opacity-70">
-        <a
+        <Link
           href="/#about"
           aria-label="Scroll down to learn more"
           className="block p-2"
         >
           <div className="w-[1px] h-12 md:h-16 bg-gradient-to-b from-white/0 via-white to-white/0 animate-pulse" />
-        </a>
+        </Link>
       </div>
     </section>
   );

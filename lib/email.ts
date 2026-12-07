@@ -15,6 +15,7 @@ const villaMapsLink =
 const villaWifiSsid = process.env.VILLA_WIFI_SSID || "";
 const villaWifiPassword = process.env.VILLA_WIFI_PASSWORD || "";
 const villaPhone = process.env.VILLA_PHONE || "+977-9865345753";
+const villaWhatsAppPhone = process.env.VILLA_WHATSAPP_PHONE || "+977-9713992974";
 const villaEntryNotes =
   process.env.VILLA_ENTRY_NOTES ||
   `You will arrive right in front of our house, just 3 minutes before the Sauraha bus park, on the main tourist road. If you're on a tourist coach, simply call us at ${villaPhone} or tell the driver to drop you near "Gauri Gai Chowk," which is between street no. 6 and 7. Our location is just a short walk from there. You can also find us on Google by searching "Vacation Vibe Villa" for our exact location. If you're coming by car, follow the main road into Sauraha; we're easy to find, and free parking is available on-site.`;
@@ -206,7 +207,7 @@ ${priceLines(data)}
 Special requests: ${data.message || "None"}
 
 ${bank ? `If confirmed, payment details:\n${bank}\n` : ""}
-Questions? WhatsApp us at ${villaPhone}.
+Questions? WhatsApp us at ${villaWhatsAppPhone}.
 
 Warm regards,
 ${siteName} Team
@@ -227,7 +228,7 @@ ${siteName} Team
         <tr><td style="padding: 8px 0; font-weight: bold;">Special requests:</td><td style="padding: 8px 0;">${escapeHtml(data.message || "None")}</td></tr>
       </table>
       ${bankHtml(data)}
-      <p style="margin-top: 24px;">Questions? WhatsApp us at <a href="https://wa.me/${villaPhone.replace(/\+/g, "").replace(/-/g, "")}" style="color: #c9a96e;">${escapeHtml(villaPhone)}</a>.</p>
+      <p style="margin-top: 24px;">Questions? WhatsApp us at <a href="https://wa.me/${villaWhatsAppPhone.replace(/\+/g, "").replace(/-/g, "")}" style="color: #c9a96e;">${escapeHtml(villaWhatsAppPhone)}</a>.</p>
       <p style="margin-top: 24px; font-size: 14px; color: #6b6b6b;">Warm regards,<br/>${siteName} Team</p>
     </div>
   `;
@@ -310,7 +311,7 @@ export async function sendBookingStatusEmail(data: {
   const safeName = escapeHtml(data.name);
   const safeCheckIn = escapeHtml(data.checkIn);
   const safeCheckOut = escapeHtml(data.checkOut);
-  const safePhone = escapeHtml(villaPhone);
+  const safePhone = escapeHtml(villaWhatsAppPhone);
   const safeAddress = escapeHtml(villaAddress);
   const safeEntry = escapeHtml(villaEntryNotes);
   const safeMaps = escapeHtml(villaMapsLink);
@@ -327,7 +328,7 @@ Check-in: ${data.checkIn}
 Check-out: ${data.checkOut}
 Guests: ${data.guests}
 
-Please feel free to reply to this email or contact us on WhatsApp at ${villaPhone} to explore alternative dates.
+Please feel free to reply to this email or contact us on WhatsApp at ${villaWhatsAppPhone} to explore alternative dates.
 
 Warm regards,
 ${siteName} Team
@@ -343,7 +344,7 @@ ${siteName} Team
           <tr><td style="padding: 8px 0; font-weight: bold;">Check-out:</td><td style="padding: 8px 0;">${safeCheckOut}</td></tr>
           <tr><td style="padding: 8px 0; font-weight: bold;">Guests:</td><td style="padding: 8px 0;">${data.guests}</td></tr>
         </table>
-        <p style="margin-top: 24px;">Please feel free to reply to this email or contact us on WhatsApp at <a href="https://wa.me/${villaPhone.replace(/\+/g, "").replace(/-/g, "")}" style="color: #c9a96e;">${safePhone}</a> to explore alternative dates.</p>
+        <p style="margin-top: 24px;">Please feel free to reply to this email or contact us on WhatsApp at <a href="https://wa.me/${villaWhatsAppPhone.replace(/\+/g, "").replace(/-/g, "")}" style="color: #c9a96e;">${safePhone}</a> to explore alternative dates.</p>
         <p style="margin-top: 24px; font-size: 14px; color: #6b6b6b;">Warm regards,<br/>${siteName} Team</p>
       </div>
     `;
@@ -389,7 +390,7 @@ Amenities on request:
 - Iron
 Please let us know in advance if you would like to use any of these.
 
-If you have any questions, reply to this email or contact us on WhatsApp at ${villaPhone}.
+If you have any questions, reply to this email or contact us on WhatsApp at ${villaWhatsAppPhone}.
 
 Looking forward to hosting you!
 
@@ -428,7 +429,7 @@ ${siteName} Team
       </ul>
       <p>Please reply to this email or message us on WhatsApp if you would like to use any of these.</p>
 
-      <p style="margin-top: 24px;">If you have any questions, reply to this email or contact us on WhatsApp at <a href="https://wa.me/${villaPhone.replace(/\+/g, "").replace(/-/g, "")}" style="color: #c9a96e;">${safePhone}</a>.</p>
+      <p style="margin-top: 24px;">If you have any questions, reply to this email or contact us on WhatsApp at <a href="https://wa.me/${villaWhatsAppPhone.replace(/\+/g, "").replace(/-/g, "")}" style="color: #c9a96e;">${safePhone}</a>.</p>
       <p style="margin-top: 24px; font-size: 14px; color: #6b6b6b;">Looking forward to hosting you!<br/>${siteName} Team</p>
     </div>
   `;
