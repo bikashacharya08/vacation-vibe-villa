@@ -77,5 +77,33 @@ A world-class, luxury front-end and admin dashboard for **Vacation Vibe Villa**,
 
 ## ☁️ Deployment
 
-The site is configured for seamless deployment on **Vercel**. Every push to the `master` branch automatically triggers a production build.
-Ensure all Environment Variables are added to the Vercel project settings before deploying.
+### Netlify (recommended)
+
+This repo includes `netlify.toml` and uses `@netlify/plugin-nextjs`.
+
+1. In Netlify, **Add new site** → **Import from Git** → select this GitHub repo.
+2. Build settings (auto-detected from `netlify.toml`):
+   - Build command: `npm run build`
+   - Node version: `22`
+3. Add environment variables in Netlify (Site configuration → Environment variables):
+   - `DATABASE_URL`
+   - `JWT_SECRET`
+   - `RESEND_API_KEY`
+   - `OWNER_EMAIL`
+   - `FROM_EMAIL` (optional, has default)
+   - `WHATSAPP_ADMIN_NUMBER` (WhatsApp number that receives booking notifications)
+   - `VILLA_WHATSAPP_PHONE` (public WhatsApp number shown to guests)
+   - `VILLA_PHONE` (phone/call number)
+   - `ADMIN_EMAIL` / `ADMIN_PASSWORD` (for admin setup/seed flow as used by your setup)
+4. Deploy. After DNS is pointed to Netlify, verify:
+   - `/api/health`
+   - booking/contact forms
+   - `/admin/login`
+
+Notes:
+- Keep the database on **Neon/Postgres** (`DATABASE_URL`); no localhost DB migration is needed.
+- `next.config.ts` disables `output: "standalone"` automatically on Netlify (`NETLIFY` env var) while keeping it for Docker/Vercel.
+
+### Vercel
+
+Also compatible with Vercel. Pushes to `master` can trigger a production build if the repo is connected.

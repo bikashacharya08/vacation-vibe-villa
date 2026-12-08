@@ -37,7 +37,8 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
-  output: "standalone",
+  // Netlify uses its own Next.js runtime; keep standalone for Docker/Vercel.
+  output: process.env.NETLIFY ? undefined : "standalone",
   images: {
     formats: ["image/avif", "image/webp"],
     deviceSizes: [480, 768, 1024, 1280, 1536],
