@@ -3,8 +3,11 @@ import bcrypt from "bcryptjs";
 import { withDb } from "../lib/prisma";
 
 async function main() {
-  const username = process.env.ADMIN_USERNAME || "admin";
-  const password = process.env.ADMIN_PASSWORD || "admin123";
+  const username = process.env.ADMIN_USERNAME;
+  const password = process.env.ADMIN_PASSWORD;
+  if (!username || !password) {
+    throw new Error("ADMIN_USERNAME and ADMIN_PASSWORD are required");
+  }
 
   await withDb(async (prisma) => {
     const hashed = bcrypt.hashSync(password, 12);
@@ -14,7 +17,7 @@ async function main() {
         where: { username },
         data: { password: hashed },
       });
-      console.log("Admin user password updated:", username);
+      console.log("Admin user password updated");
     } else {
       await prisma.admin.create({
         data: {
@@ -22,7 +25,7 @@ async function main() {
           password: hashed,
         },
       });
-      console.log("Admin user created:", username);
+      console.log("Admin user created");
     }
 
     const property = await prisma.property.findFirst({ orderBy: { id: "asc" } });
