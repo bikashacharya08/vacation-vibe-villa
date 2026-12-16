@@ -55,13 +55,7 @@ A world-class, luxury front-end and admin dashboard for **Vacation Vibe Villa**,
    ```
 
 2. **Environment Variables (`.env`):**
-   ```env
-   DATABASE_URL="your_neon_postgres_url"
-   JWT_SECRET="your_secure_random_string"
-   RESEND_API_KEY="your_resend_api_key"
-   ADMIN_EMAIL="admin_login_email"
-   ADMIN_PASSWORD="admin_login_password"
-   ```
+   Copy `.env.example` to `.env` and fill in the values for your local environment. Leave the example blank.
 
 3. **Database Setup:**
    ```bash
@@ -94,7 +88,7 @@ This repo includes `netlify.toml` and uses `@netlify/plugin-nextjs`.
    - `WHATSAPP_ADMIN_NUMBER` (WhatsApp number that receives booking notifications)
    - `VILLA_WHATSAPP_PHONE` (public WhatsApp number shown to guests)
    - `VILLA_PHONE` (phone/call number)
-   - `ADMIN_EMAIL` / `ADMIN_PASSWORD` (for admin setup/seed flow as used by your setup)
+   - `ADMIN_USERNAME` / `ADMIN_PASSWORD` are used by the local admin seed and reset scripts, not by the deployed login handler.
 4. Deploy. After DNS is pointed to Netlify, verify:
    - `/api/health`
    - booking/contact forms
@@ -103,6 +97,8 @@ This repo includes `netlify.toml` and uses `@netlify/plugin-nextjs`.
 Notes:
 - Keep the database on **Neon/Postgres** (`DATABASE_URL`); no localhost DB migration is needed.
 - `next.config.ts` disables `output: "standalone"` automatically on Netlify (`NETLIFY` env var) while keeping it for Docker/Vercel.
+- Netlify secret scanning stays enabled. The key-specific exceptions in `netlify.toml` cover the admin username (an account identifier, not a password), the default email sender, and notification addresses and numbers that currently match public site contacts. Remove the relevant exception before using a private contact value for any of those keys. Never add passwords, API tokens, or database URLs to the exceptions.
+- Keep real values out of `.env.example` and out of Git. If an admin account was seeded with a previously committed password, rotate the stored password: privately configure the intended database, existing `ADMIN_USERNAME`, and a new unique `ADMIN_PASSWORD`, then run `npx tsx scripts/reset_admin.ts` from a trusted environment. Updating a Netlify variable alone does not change the stored password.
 
 ### Vercel
 
